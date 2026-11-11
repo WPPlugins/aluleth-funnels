@@ -1,8 +1,8 @@
 /**
  * Aluleth Funnels – options, quantities and order bumps in checkouts drawn on
  * the server: the WooCommerce classic checkout (the choices travel with the
- * form when WooCommerce refreshes the order) and FluentCart (the choices go
- * to our own request, then FluentCart redraws its summary).
+ * form when WooCommerce refreshes the order), FluentCart and Aluleth Commerce
+ * (the choices go to our own request, then the store draws its summary again).
  */
 ( function () {
 	'use strict';
@@ -13,10 +13,11 @@
 		var ui = window.fluent_cart_checkout_ui_service;
 		var status = box.querySelector( '.alfn-bump__status' );
 		var body = new window.FormData();
-		body.append( 'action', 'aluleth_funnels_fc' );
+		var commerce = 'aluleth-commerce' === cfg.store;
+		body.append( 'action', cfg.action || 'aluleth_funnels_fc' );
 		body.append( 'nonce', cfg.nonce );
 		body.append( 'step', cfg.step );
-		body.append( 'fct_cart_hash', cfg.hash );
+		body.append( commerce ? 'cart' : 'fct_cart_hash', cfg.hash );
 		Object.keys( ask ).forEach( function ( key ) {
 			body.append( key, ask[ key ] );
 		} );
@@ -64,7 +65,7 @@
 						fresh.textContent = '1' === ask.on ? cfg.added : cfg.removed;
 					}, 150 );
 				}
-				window.dispatchEvent( new window.Event( 'fluentCartNotifyCartDrawerItemChanged' ) );
+				window.dispatchEvent( new window.Event( commerce ? 'alc:refresh' : 'fluentCartNotifyCartDrawerItemChanged' ) );
 			} )
 			.catch( function () {
 				box.classList.remove( 'is-busy' );
@@ -106,7 +107,7 @@
 		}
 		window.clearTimeout( timer );
 		timer = window.setTimeout( function () {
-			if ( cfg && 'fluentcart' === cfg.store ) {
+			if ( cfg && ( 'fluentcart' === cfg.store || 'aluleth-commerce' === cfg.store ) ) {
 				fluent( box, ask );
 			} else if ( window.jQuery ) {
 				// WooCommerce classic checkout: our fields are in the form it sends.

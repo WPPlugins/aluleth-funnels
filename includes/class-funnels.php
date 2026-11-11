@@ -63,7 +63,7 @@ final class Funnels {
 			),
 			'checkout' => array(
 				'label' => __( 'Checkout', 'aluleth-funnels' ),
-				'help'  => __( 'WooCommerce or FluentCart', 'aluleth-funnels' ),
+				'help'  => __( 'WooCommerce, FluentCart or Aluleth Commerce', 'aluleth-funnels' ),
 			),
 			'upsell'   => array(
 				'label' => __( 'One-click upsell', 'aluleth-funnels' ),

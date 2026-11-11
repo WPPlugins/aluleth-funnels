@@ -74,7 +74,7 @@ final class Screen_Import {
 			do_action( 'aluleth_funnels_new_ai' );
 			return;
 		}
-		echo '<div class="alfn-empty-box"><h2>' . esc_html__( 'A whole funnel from a few sentences', 'aluleth-funnels' ) . '</h2><p>' . esc_html__( 'With Aluleth Funnels Pro, say what you sell and pick the products: the AI connected in Settings › Connectors writes the pages of one of our templates, the order bump and offers among your products (prices from your store), and the funnel emails. It is made as a draft, switched off.', 'aluleth-funnels' ) . '</p><p>' . esc_html__( 'AI funnels sell WooCommerce products, so they need WooCommerce. Funnels for FluentCart and funnels that collect leads without a store are made from a template or a blank funnel.', 'aluleth-funnels' ) . '</p></div>';
+		echo '<div class="alfn-empty-box"><h2>' . esc_html__( 'A whole funnel from a few sentences', 'aluleth-funnels' ) . '</h2><p>' . esc_html__( 'With Aluleth Funnels Pro, say what you sell and pick the products: the AI connected in Settings › Connectors writes the pages of one of our templates, the order bump and offers among your products (prices from your store), and the funnel emails. It is made as a draft, switched off.', 'aluleth-funnels' ) . '</p><p>' . esc_html__( 'AI funnels sell WooCommerce products, so they need WooCommerce. Funnels for FluentCart or Aluleth Commerce and funnels that collect leads without a store are made from a template or a blank funnel.', 'aluleth-funnels' ) . '</p></div>';
 	}
 
 	/**

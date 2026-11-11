@@ -123,7 +123,11 @@ final class Screen_Checkout {
 							</tbody>
 						</table>
 					<?php else : ?>
-						<p class="al-help"><?php esc_html_e( 'FluentCart checkouts ask the fields set in FluentCart › Settings › Checkout fields.', 'aluleth-funnels' ); ?></p>
+						<?php if ( Store_Commerce::KEY === $funnel['store'] ) : ?>
+							<p class="al-help"><?php esc_html_e( 'Aluleth Commerce checkouts ask the fields set in Commerce › Settings › Checkout.', 'aluleth-funnels' ); ?></p>
+						<?php else : ?>
+							<p class="al-help"><?php esc_html_e( 'FluentCart checkouts ask the fields set in FluentCart › Settings › Checkout fields.', 'aluleth-funnels' ); ?></p>
+						<?php endif; ?>
 					<?php endif; ?>
 				</section>
 			</div>

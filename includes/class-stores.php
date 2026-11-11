@@ -1,7 +1,7 @@
 <?php
 /**
- * The stores a funnel can sell from: WooCommerce (Store_Woo) and FluentCart
- * (Store_Fluent). Each funnel sells from one store.
+ * The stores a funnel can sell from: WooCommerce (Store_Woo), FluentCart
+ * (Store_Fluent) and Aluleth Commerce (Store_Commerce). Each funnel sells from one store.
  *
  * @package Aluleth\Funnels
  */
@@ -24,6 +24,7 @@ final class Stores {
 		return array(
 			'woocommerce' => Store_Woo::class,
 			'fluentcart'  => Store_Fluent::class,
+			Store_Commerce::KEY => Store_Commerce::class,
 		);
 	}
 

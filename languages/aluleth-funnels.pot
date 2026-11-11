@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aluleth Funnels 0.13.7\n"
+"Project-Id-Version: Aluleth Funnels 0.13.8\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aluleth-funnels\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-06T18:01:05+00:00\n"
+"POT-Creation-Date: 2026-11-11T07:07:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: aluleth-funnels\n"
@@ -408,6 +408,7 @@ msgid "Choose the product of this checkout on the funnel canvas."
 msgstr ""
 
 #: includes/class-blocks.php:476
+#: includes/class-store-commerce.php:507
 #: includes/class-store-fluent.php:611
 #: includes/class-store-woo.php:487
 msgid "This offer can not be bought at the moment."
@@ -424,6 +425,8 @@ msgstr ""
 #: includes/class-blocks.php:506
 #: includes/class-screen-canvas.php:128
 #: includes/class-screen-canvas.php:614
+#: includes/class-store-commerce.php:737
+#: includes/class-store-commerce.php:738
 msgid "Paid"
 msgstr ""
 
@@ -643,6 +646,57 @@ msgstr ""
 msgid "off"
 msgstr ""
 
+#: includes/class-commerce-checkout.php:402
+#: includes/class-fluent-checkout.php:437
+#: assets/woo-blocks.js:67
+msgid "Added to your order."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:403
+#: includes/class-fluent-checkout.php:438
+#: assets/woo-blocks.js:67
+msgid "Removed from your order."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:404
+#: includes/class-fluent-checkout.php:439
+#: assets/woo-blocks.js:69
+msgid "Sorry, this could not be changed. Please try again."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:488
+#: includes/class-commerce-checkout.php:506
+#: includes/class-fluent-checkout.php:532
+#: includes/class-fluent-checkout.php:550
+msgid "This offer is not available."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:538
+#: includes/class-fluent-checkout.php:590
+msgid "This product is not part of the offer."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:541
+#: includes/class-commerce-checkout.php:565
+#: includes/class-fluent-checkout.php:593
+#: includes/class-fluent-checkout.php:628
+msgid "This change is not possible here."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:544
+#: includes/class-fluent-checkout.php:597
+msgid "This product is not available."
+msgstr ""
+
+#: includes/class-commerce-checkout.php:576
+#: includes/class-commerce-checkout.php:589
+#: includes/class-commerce-checkout.php:594
+#: includes/class-fluent-checkout.php:639
+#: includes/class-fluent-checkout.php:652
+#: includes/class-fluent-checkout.php:657
+msgid "Please reload the page and try again."
+msgstr ""
+
 #: includes/class-design.php:839
 msgid "“[A real customer’s words, added by you once you have them.]”"
 msgstr ""
@@ -692,45 +746,6 @@ msgstr ""
 #: includes/class-woo-checkout.php:1207
 #: includes/class-woo-checkout.php:1220
 msgid "The special offer in your order has changed and was taken out. Please check your order and pay again."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:437
-#: assets/woo-blocks.js:67
-msgid "Added to your order."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:438
-#: assets/woo-blocks.js:67
-msgid "Removed from your order."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:439
-#: assets/woo-blocks.js:69
-msgid "Sorry, this could not be changed. Please try again."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:532
-#: includes/class-fluent-checkout.php:550
-msgid "This offer is not available."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:590
-msgid "This product is not part of the offer."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:593
-#: includes/class-fluent-checkout.php:628
-msgid "This change is not possible here."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:597
-msgid "This product is not available."
-msgstr ""
-
-#: includes/class-fluent-checkout.php:639
-#: includes/class-fluent-checkout.php:652
-#: includes/class-fluent-checkout.php:657
-msgid "Please reload the page and try again."
 msgstr ""
 
 #. translators: %s: step name.
@@ -905,7 +920,7 @@ msgid "Checkout"
 msgstr ""
 
 #: includes/class-funnels.php:66
-msgid "WooCommerce or FluentCart"
+msgid "WooCommerce, FluentCart or Aluleth Commerce"
 msgstr ""
 
 #: includes/class-funnels.php:69
@@ -1630,12 +1645,12 @@ msgid "Theme"
 msgstr ""
 
 #: includes/class-screen-canvas.php:621
-#: includes/class-screen-checkout.php:182
+#: includes/class-screen-checkout.php:186
 msgid "Shown"
 msgstr ""
 
 #: includes/class-screen-canvas.php:621
-#: includes/class-screen-checkout.php:189
+#: includes/class-screen-checkout.php:193
 msgid "Added"
 msgstr ""
 
@@ -1670,22 +1685,22 @@ msgid "no order bump"
 msgstr ""
 
 #: includes/class-screen-canvas.php:659
-#: includes/class-screen-checkout.php:280
+#: includes/class-screen-checkout.php:284
 msgid "Store price"
 msgstr ""
 
 #: includes/class-screen-canvas.php:660
-#: includes/class-screen-checkout.php:281
+#: includes/class-screen-checkout.php:285
 msgid "% off"
 msgstr ""
 
 #: includes/class-screen-canvas.php:661
-#: includes/class-screen-checkout.php:282
+#: includes/class-screen-checkout.php:286
 msgid "Amount off"
 msgstr ""
 
 #: includes/class-screen-canvas.php:662
-#: includes/class-screen-checkout.php:283
+#: includes/class-screen-checkout.php:287
 msgid "Fixed price"
 msgstr ""
 
@@ -1694,30 +1709,30 @@ msgid "The offer"
 msgstr ""
 
 #: includes/class-screen-canvas.php:675
-#: includes/class-screen-checkout.php:266
+#: includes/class-screen-checkout.php:270
 msgid "Product (ID)"
 msgstr ""
 
 #: includes/class-screen-canvas.php:677
-#: includes/class-screen-checkout.php:268
+#: includes/class-screen-checkout.php:272
 msgid "Not for sale at the moment."
 msgstr ""
 
 #: includes/class-screen-canvas.php:679
 #: includes/class-screen-canvas.php:807
-#: includes/class-screen-checkout.php:270
+#: includes/class-screen-checkout.php:274
 msgid "Find a product"
 msgstr ""
 
 #: includes/class-screen-canvas.php:680
 #: includes/class-screen-canvas.php:808
-#: includes/class-screen-checkout.php:271
+#: includes/class-screen-checkout.php:275
 msgid "Name or SKU"
 msgstr ""
 
 #: includes/class-screen-canvas.php:681
 #: includes/class-screen-canvas.php:809
-#: includes/class-screen-checkout.php:272
+#: includes/class-screen-checkout.php:276
 msgid "Products found"
 msgstr ""
 
@@ -2024,131 +2039,135 @@ msgstr ""
 msgid "In this checkout"
 msgstr ""
 
-#: includes/class-screen-checkout.php:126
+#: includes/class-screen-checkout.php:127
+msgid "Aluleth Commerce checkouts ask the fields set in Commerce › Settings › Checkout."
+msgstr ""
+
+#: includes/class-screen-checkout.php:129
 msgid "FluentCart checkouts ask the fields set in FluentCart › Settings › Checkout fields."
 msgstr ""
 
-#: includes/class-screen-checkout.php:142
+#: includes/class-screen-checkout.php:146
 msgid "Save the checkout"
 msgstr ""
 
-#: includes/class-screen-checkout.php:165
+#: includes/class-screen-checkout.php:169
 #: includes/class-screen-import.php:165
 msgid "Order bumps"
 msgstr ""
 
-#: includes/class-screen-checkout.php:165
+#: includes/class-screen-checkout.php:169
 msgid "Order bump"
 msgstr ""
 
 #. translators: %d: most bumps in one checkout.
-#: includes/class-screen-checkout.php:170
+#: includes/class-screen-checkout.php:174
 #, php-format
 msgid "Up to %d bumps. They show together, in this order."
 msgstr ""
 
-#: includes/class-screen-checkout.php:183
+#: includes/class-screen-checkout.php:187
 msgid "Taken"
 msgstr ""
 
 #. translators: %s: percentage of buyers.
-#: includes/class-screen-checkout.php:186
+#: includes/class-screen-checkout.php:190
 #, php-format
 msgid "%s of buyers"
 msgstr ""
 
-#: includes/class-screen-checkout.php:197
+#: includes/class-screen-checkout.php:201
 msgid "Add a bump"
 msgstr ""
 
-#: includes/class-screen-checkout.php:201
+#: includes/class-screen-checkout.php:205
 msgid "When ticked, the product is added to the order. It is paid with the order, so it works with every payment method. The bump price only applies in this checkout."
 msgstr ""
 
 #. translators: 1: position, 2: product name.
-#: includes/class-screen-checkout.php:230
+#: includes/class-screen-checkout.php:234
 msgid "New bump"
 msgstr ""
 
 #. translators: 1: position, 2: product name.
-#: includes/class-screen-checkout.php:230
+#: includes/class-screen-checkout.php:234
 #, php-format
 msgid "Bump %1$d · %2$s"
 msgstr ""
 
 #. translators: 1: position, 2: product name.
-#: includes/class-screen-checkout.php:230
+#: includes/class-screen-checkout.php:234
 msgid "no product yet"
 msgstr ""
 
 #. translators: 1: buyers who took it, 2: buyers who saw it, 3: percentage, 4: amount added.
-#: includes/class-screen-checkout.php:242
+#: includes/class-screen-checkout.php:246
 #, php-format
 msgid "Taken by %1$s of %2$s buyers who saw it (%3$s) · added %4$s"
 msgstr ""
 
-#: includes/class-screen-checkout.php:246
+#: includes/class-screen-checkout.php:250
 msgid "Position"
 msgstr ""
 
-#: includes/class-screen-checkout.php:252
+#: includes/class-screen-checkout.php:256
 msgid "Delete this bump"
 msgstr ""
 
-#: includes/class-screen-checkout.php:259
+#: includes/class-screen-checkout.php:263
 msgid "This bump has conditions made with Aluleth Funnels Pro (a separate plugin): it shows only while that plugin is active."
 msgstr ""
 
-#: includes/class-screen-checkout.php:262
+#: includes/class-screen-checkout.php:266
 msgid "On (offer this product with a tick box)"
 msgstr ""
 
-#: includes/class-screen-checkout.php:262
+#: includes/class-screen-checkout.php:266
 msgid "Offer one more product with a tick box in this checkout"
 msgstr ""
 
-#: includes/class-screen-checkout.php:277
+#: includes/class-screen-checkout.php:281
 msgid "Price in the bump"
 msgstr ""
 
-#: includes/class-screen-checkout.php:289
+#: includes/class-screen-checkout.php:293
 msgid "Value (a percentage, or an amount like 12.50)"
 msgstr ""
 
-#: includes/class-screen-checkout.php:294
+#: includes/class-screen-checkout.php:298
 msgid "Headline (the tick box label)"
 msgstr ""
 
-#: includes/class-screen-checkout.php:295
+#: includes/class-screen-checkout.php:299
 msgid "Yes, add {product} for {price}"
 msgstr ""
 
-#: includes/class-screen-checkout.php:296
+#: includes/class-screen-checkout.php:300
 msgid "{product} and {price} are replaced by the product name and the bump price."
 msgstr ""
 
-#: includes/class-screen-checkout.php:297
+#: includes/class-screen-checkout.php:301
 msgid "Text"
 msgstr ""
 
-#: includes/class-screen-checkout.php:300
+#: includes/class-screen-checkout.php:304
 #: includes/class-screen-library.php:166
 msgid "Look"
 msgstr ""
 
-#: includes/class-screen-checkout.php:306
+#: includes/class-screen-checkout.php:310
 msgid "Where"
 msgstr ""
 
-#: includes/class-screen-checkout.php:314
+#: includes/class-screen-checkout.php:318
 msgid "When ticked, the product…"
 msgstr ""
 
-#: includes/class-screen-checkout.php:315
+#: includes/class-screen-checkout.php:319
 msgid "is added to the order"
 msgstr ""
 
-#: includes/class-screen-checkout.php:316
+#: includes/class-screen-checkout.php:320
 msgid "replaces the products of this checkout (an upgrade or a bundle)"
 msgstr ""
 
@@ -2182,7 +2201,7 @@ msgid "With Aluleth Funnels Pro, say what you sell and pick the products: the AI
 msgstr ""
 
 #: includes/class-screen-import.php:77
-msgid "AI funnels sell WooCommerce products, so they need WooCommerce. Funnels for FluentCart and funnels that collect leads without a store are made from a template or a blank funnel."
+msgid "AI funnels sell WooCommerce products, so they need WooCommerce. Funnels for FluentCart or Aluleth Commerce and funnels that collect leads without a store are made from a template or a blank funnel."
 msgstr ""
 
 #: includes/class-screen-import.php:110
@@ -2870,7 +2889,7 @@ msgid "Your store"
 msgstr ""
 
 #: includes/class-setup-steps.php:63
-msgid "WooCommerce or FluentCart, payments"
+msgid "WooCommerce, FluentCart or Aluleth Commerce, payments"
 msgstr ""
 
 #: includes/class-setup-steps.php:70
@@ -2906,7 +2925,7 @@ msgid "Not installed"
 msgstr ""
 
 #: includes/class-setup-steps.php:160
-msgid "Install and set up WooCommerce or FluentCart first (Plugins › Add New), then come back: this assistant keeps your place."
+msgid "Install and set up WooCommerce, FluentCart or Aluleth Commerce first (Plugins › Add New), then come back: this assistant keeps your place."
 msgstr ""
 
 #: includes/class-setup-steps.php:164
@@ -2981,7 +3000,7 @@ msgid "WooCommerce stores: the funnel sells your WooCommerce products. Uses the 
 msgstr ""
 
 #: includes/class-setup-steps.php:297
-msgid "Needs WooCommerce: AI funnels sell WooCommerce products. For FluentCart or a funnel without a store, start from a template"
+msgid "Needs WooCommerce: AI funnels sell WooCommerce products. For FluentCart, Aluleth Commerce or a funnel without a store, start from a template"
 msgstr ""
 
 #: includes/class-setup-steps.php:302
@@ -3064,13 +3083,35 @@ msgstr ""
 msgid "My first funnel"
 msgstr ""
 
+#: includes/class-store-commerce.php:242
 #: includes/class-store-fluent.php:291
 msgid "Tax"
 msgstr ""
 
+#: includes/class-store-commerce.php:505
 #: includes/class-store-fluent.php:609
 #: includes/class-store-woo.php:485
 msgid "Your cart is empty."
+msgstr ""
+
+#: includes/class-store-commerce.php:739
+msgid "Refunded"
+msgstr ""
+
+#: includes/class-store-commerce.php:741
+msgid "Waiting for payment"
+msgstr ""
+
+#: includes/class-store-commerce.php:782
+msgid "Not yet: buyers go straight to the next page."
+msgstr ""
+
+#: includes/class-store-commerce.php:787
+msgid "Payment methods"
+msgstr ""
+
+#: includes/class-store-commerce.php:789
+msgid "No payment method is turned on in Aluleth Commerce."
 msgstr ""
 
 #: includes/class-store-woo.php:485

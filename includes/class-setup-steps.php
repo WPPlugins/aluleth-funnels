@@ -60,7 +60,7 @@ final class Setup_Steps {
 				'steps'  => array(
 					'store'   => array(
 						'title'   => __( 'Your store', 'aluleth-funnels' ),
-						'hint'    => __( 'WooCommerce or FluentCart, payments', 'aluleth-funnels' ),
+						'hint'    => __( 'WooCommerce, FluentCart or Aluleth Commerce, payments', 'aluleth-funnels' ),
 						'render'  => array( __CLASS__, 'store' ),
 						'save'    => array( __CLASS__, 'save_store' ),
 						'summary' => array( __CLASS__, 'store_summary' ),
@@ -157,7 +157,7 @@ final class Setup_Steps {
 		}
 		$html .= '</ul>';
 		if ( ! $active ) {
-			return $html . '<p class="al-setup-error">' . esc_html__( 'Install and set up WooCommerce or FluentCart first (Plugins › Add New), then come back: this assistant keeps your place.', 'aluleth-funnels' ) . '</p>';
+			return $html . '<p class="al-setup-error">' . esc_html__( 'Install and set up WooCommerce, FluentCart or Aluleth Commerce first (Plugins › Add New), then come back: this assistant keeps your place.', 'aluleth-funnels' ) . '</p>';
 		}
 		if ( count( $active ) > 1 ) {
 			$want  = isset( $answers['store'] ) ? (string) $answers['store'] : $active[0];
@@ -294,7 +294,7 @@ final class Setup_Steps {
 			),
 			'ai'       => array(
 				'label' => __( 'Describe it, AI drafts it', 'aluleth-funnels' ),
-				'text'  => $woo ? __( 'WooCommerce stores: the funnel sells your WooCommerce products. Uses the AI provider connected in Settings › Connectors', 'aluleth-funnels' ) : __( 'Needs WooCommerce: AI funnels sell WooCommerce products. For FluentCart or a funnel without a store, start from a template', 'aluleth-funnels' ),
+				'text'  => $woo ? __( 'WooCommerce stores: the funnel sells your WooCommerce products. Uses the AI provider connected in Settings › Connectors', 'aluleth-funnels' ) : __( 'Needs WooCommerce: AI funnels sell WooCommerce products. For FluentCart, Aluleth Commerce or a funnel without a store, start from a template', 'aluleth-funnels' ),
 				'ok'    => $ai && $woo,
 				'pro'   => ! $ai,
 			),

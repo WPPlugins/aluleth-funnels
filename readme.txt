@@ -4,11 +4,11 @@ Tags: sales funnel, funnel builder, order bump, checkout, woocommerce
 Requires at least: 7.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.13.7
+Stable tag: 0.13.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Sales funnel builder for WooCommerce and FluentCart: sales and opt-in pages, checkouts, order bumps and one-click upsells, on a visual canvas.
+Sales funnel builder for WooCommerce, FluentCart and Aluleth Commerce: sales and opt-in pages, checkouts, order bumps and upsells on a visual canvas.
 
 == Description ==
 
@@ -42,7 +42,7 @@ Aluleth Funnels takes your visitors from one page to the next: a sales or opt-in
 * Blocks (and shortcodes for other builders): "Next step" button, opt-in form, the checkout, one-click offer buttons, order details, "Add to calendar" for a webinar or a call.
 * Addresses like `/go/spring-course/`; the start of the address can be changed.
 
-**Checkout for WooCommerce and FluentCart**
+**Checkout for WooCommerce, FluentCart and Aluleth Commerce**
 
 * A checkout step sells the products you choose (with quantities and an optional coupon), with the store's own checkout: taxes, shipping, coupons and payment methods work as usual. Payment fields come from your payment gateways; card numbers never reach this plugin.
 * After payment the buyer goes to the next step of the funnel (usually the thank-you page), which shows what they ordered.
@@ -99,7 +99,7 @@ Aluleth Funnels Pro, a separate plugin, adds more ready-made funnels (new ones w
 
 == Frequently Asked Questions ==
 
-= Do I need WooCommerce or FluentCart? =
+= Do I need a store plugin (WooCommerce, FluentCart or Aluleth Commerce)? =
 
 Only to sell. Funnels that collect leads (opt-in steps) work without a store.
 
@@ -133,7 +133,7 @@ The thank-you page of a webinar or event funnel can show an "Add to Google Calen
 
 = Payments =
 
-Checkouts and one-click offers are paid through your store plugin (WooCommerce or FluentCart) and the payment methods you set up there, like any other order of your store. Aluleth Funnels contacts no payment service itself.
+Checkouts and one-click offers are paid through your store plugin (WooCommerce, FluentCart or Aluleth Commerce) and the payment methods you set up there, like any other order of your store. Aluleth Funnels contacts no payment service itself.
 
 = Shared Aluleth screens =
 
@@ -160,6 +160,9 @@ Aluleth Funnels sends nothing to us. When you set ad pixels (Funnels › Setting
 The templates use these fonts, under the SIL Open Font License 1.1 (see assets/fonts/LICENSE.txt): Manrope, Instrument Sans, Jost, DM Sans, Ysabeau Office, Outfit and Bricolage Grotesque.
 
 == Changelog ==
+
+= 0.13.8 =
+* Aluleth Commerce as a store: checkout steps drawn from the step's own cart (options and order bumps priced by the store), a "Your store checkout" step that replaces the Aluleth Commerce checkout page, paid and refunded orders counted in the funnel numbers, and a thank-you step that shows the bank details of bank transfer orders. One-click offers after payment are not available with Aluleth Commerce yet (they need saved payment methods).
 
 = 0.13.7 =
 * Up to 5 order bumps per checkout and up to 10 one-click offers per funnel, and each answer to an offer ("no thanks", payment that can not be taken) can lead to its own step, such as a downsell. An order bump can replace the products of its checkout (an upgrade or a bundle).

@@ -1,7 +1,7 @@
 <?php
 /**
  * HTML of the options, quantities and order bump of a funnel checkout, for
- * checkouts drawn on the server (WooCommerce classic checkout, FluentCart).
+ * checkouts drawn on the server (WooCommerce classic checkout, FluentCart, Aluleth Commerce).
  * The Checkout block draws the same parts in its own script (woo-blocks.js).
  *
  * @package Aluleth\Funnels
