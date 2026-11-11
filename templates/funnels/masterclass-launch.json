@@ -1,0 +1,250 @@
+{
+ "id": "masterclass-launch",
+ "order": 1,
+ "name": "Masterclass launch",
+ "goal": "course",
+ "look": "clean",
+ "tier": "free",
+ "text": "Long sales page with modules, teacher, questions and promise, a checkout with a workbook bump, a 1:1 call in one click.",
+ "palette": "blue",
+ "fonts": {
+  "head": "instrument-sans",
+  "body": "instrument-sans"
+ },
+ "style": {
+  "radius": 16,
+  "button": 12,
+  "weight": 700,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Sales page",
+   "sections": [
+    {
+     "kind": "bar",
+     "brand": "[Your brand]",
+     "note": "Doors close [the date]"
+    },
+    {
+     "kind": "hero",
+     "variant": "split",
+     "tone": "soft",
+     "badge": "Online course · [6 weeks]",
+     "title": "[The result your buyer gets], without [the thing they fear]",
+     "text": "[One or two sentences: who this course is for, and what changes for them after it.]",
+     "cta": "Join the course – [your price]",
+     "note": "[30-day refund promise] · Lifetime access",
+     "media": "[Your intro video]"
+    },
+    {
+     "kind": "features",
+     "style": "numbers",
+     "title": "What you will be able to do",
+     "text": "[A sentence on the method that makes this course different.]",
+     "items": [
+      [
+       "[First thing they learn]",
+       "[What they can do after this part, in one sentence.]"
+      ],
+      [
+       "[Second thing]",
+       "[A quick win they get in the first week.]"
+      ],
+      [
+       "[Third thing]",
+       "[The mistake most people make, and how they avoid it.]"
+      ]
+     ]
+    },
+    {
+     "kind": "steps",
+     "tone": "soft",
+     "badge": "Programme",
+     "title": "Six modules, one clear path",
+     "items": [
+      [
+       "[Module 1 – the basics]",
+       "[What it covers and what they practise.]"
+      ],
+      [
+       "[Module 2 – first project]",
+       "[What they make by the end of the week.]"
+      ],
+      [
+       "[Module 3 – going further]",
+       "[The technique that unlocks the next level.]"
+      ],
+      [
+       "[Module 4 – common problems]",
+       "[How to fix what usually goes wrong.]"
+      ],
+      [
+       "[Module 5 – your own style]",
+       "[How they make it theirs.]"
+      ],
+      [
+       "[Module 6 – next steps]",
+       "[How they keep progressing after the course.]"
+      ]
+     ]
+    },
+    {
+     "kind": "about",
+     "badge": "Your teacher",
+     "title": "[Your name], [what you do]",
+     "media": "[Your photo]",
+     "text": "[Three sentences about you: your experience, who you have helped, why you made this course.]",
+     "points": [
+      "[Something you have done that matters to your buyer]",
+      "[A second proof of experience]"
+     ]
+    },
+    {
+     "kind": "quotes",
+     "title": "What students say",
+     "count": 3
+    },
+    {
+     "kind": "offer",
+     "badge": "Join",
+     "title": "Choose how you learn",
+     "best": 1,
+     "items": [
+      [
+       "Course",
+       "[your price]",
+       "[All modules, exercises and updates.]",
+       "Join the course"
+      ],
+      [
+       "Course + feedback",
+       "[your price]",
+       "[Everything in Course, plus [two of them] reviews of your work.]",
+       "Join with feedback"
+      ]
+     ],
+     "note": "Secure payment. [Your refund promise]."
+    },
+    {
+     "kind": "faq",
+     "title": "Questions",
+     "items": [
+      [
+       "[How long do I have access?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Do I need any experience?]",
+       "[Your answer.]"
+      ],
+      [
+       "[What if it is not for me?]",
+       "[Your refund promise, in plain words.]"
+      ],
+      [
+       "[How much time does it take each week?]",
+       "[Your answer.]"
+      ]
+     ]
+    },
+    {
+     "kind": "guarantee",
+     "title": "[30 days] to change your mind",
+     "text": "[Write your promise in plain words: what they do, what you give back.]"
+    },
+    {
+     "kind": "cta",
+     "tone": "dark",
+     "title": "Ready to start?",
+     "text": "[One sentence that reminds them of the result.]",
+     "cta": "Join the course – [your price]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Yes, add the printable workbook for {price}",
+    "text": "[One line on why the workbook helps them finish the course.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "badge": "Step 2 of 2",
+     "title": "You are one step away",
+     "text": "[Remind them what they get, in one sentence.]",
+     "points": [
+      "[All modules and exercises]",
+      "[Lifetime access and updates]",
+      "[Your refund promise]"
+     ],
+     "note": "Secure payment · [Your refund promise]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "upsell",
+   "title": "1:1 call offer",
+   "offer": {
+    "mode": "percent",
+    "value": 30
+   },
+   "sections": [
+    {
+     "kind": "upsell",
+     "title": "Add a 1:1 call with [your name]",
+     "media": "[Photo of you]",
+     "text": "[One or two sentences: what this call adds to the course, and why now.]",
+     "items": [
+      "[60 minutes on your own project]",
+      "[A written plan after the call]",
+      "[Only at this price on this page]"
+     ],
+     "yes": "Yes, add the call to my order",
+     "no": "No thanks, just the course"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Welcome",
+   "sections": [
+    {
+     "kind": "order",
+     "badge": "You are in",
+     "title": "Welcome to the course!",
+     "text": "[One warm sentence. Tell them where their access is.]",
+     "items": [
+      [
+       "Check your inbox",
+       "[Your login link is on its way to you.]"
+      ],
+      [
+       "Start with module 1",
+       "[It takes about [20] minutes.]"
+      ],
+      [
+       "Say hello",
+       "[Where to ask questions or meet other students.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "checklist-magnet",
+ "order": 3,
+ "name": "Checklist magnet",
+ "goal": "leads",
+ "look": "playful",
+ "tier": "free",
+ "text": "Opt-in page for a free checklist or guide, then a page where they get it (and meet you).",
+ "palette": "plum",
+ "fonts": {
+  "head": "outfit",
+  "body": "outfit"
+ },
+ "style": {
+  "radius": 22,
+  "button": 14,
+  "weight": 700,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "optin",
+   "title": "Get the checklist",
+   "sections": [
+    {
+     "kind": "optin",
+     "variant": "split",
+     "tone": "plain",
+     "badge": "Free checklist",
+     "title": "[Get the 7-step checklist]",
+     "text": "[What they will be able to do with it, today.]",
+     "points": [
+      "[What they learn first]",
+      "[A quick win they can try today]",
+      "[The mistake most people make]"
+     ],
+     "media": "[Cover of your checklist]",
+     "button": "Send me the checklist",
+     "note": "No spam. One click to unsubscribe."
+    },
+    {
+     "kind": "features",
+     "tone": "soft",
+     "title": "Inside the checklist",
+     "items": [
+      [
+       "[Part one]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part two]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part three]",
+       "[One sentence.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "sales",
+   "title": "Your checklist",
+   "sections": [
+    {
+     "kind": "confirm",
+     "badge": "It is on its way",
+     "title": "Check your inbox",
+     "text": "[The checklist is in your email. You can also download it now.]",
+     "cta": "Download the checklist",
+     "url": "#[link-to-your-file]",
+     "items": [
+      "[Open the email from [your brand]]",
+      "[Print the checklist or keep it on your phone]",
+      "[Start with step 1 today]"
+     ],
+     "next": "What to do now"
+    },
+    {
+     "kind": "about",
+     "badge": "Who made it",
+     "title": "Hi, I am [your name]",
+     "media": "[Your photo]",
+     "text": "[Two sentences on who you are and how you help people like them.]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

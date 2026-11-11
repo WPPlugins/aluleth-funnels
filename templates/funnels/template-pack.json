@@ -1,0 +1,180 @@
+{
+ "id": "template-pack",
+ "order": 10,
+ "name": "Digital download",
+ "goal": "digital",
+ "look": "minimal",
+ "tier": "free",
+ "text": "For templates, an e-book or any download: what is inside, who it is for, promise, then the full bundle in one click.",
+ "palette": "violet",
+ "fonts": {
+  "head": "instrument-sans",
+  "body": "instrument-sans"
+ },
+ "style": {
+  "radius": 14,
+  "button": 12,
+  "weight": 700,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Download page",
+   "sections": [
+    {
+     "kind": "hero",
+     "variant": "split",
+     "tone": "soft",
+     "badge": "[Templates · e-book · pack]",
+     "title": "[Save hours with ready-made templates]",
+     "text": "[What they get, and what they will not have to do again.]",
+     "cta": "Download – [your price]",
+     "note": "Instant download",
+     "media": "[Preview of the files]"
+    },
+    {
+     "kind": "features",
+     "title": "What is inside",
+     "style": "cards",
+     "items": [
+      [
+       "[Part one]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part two]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part three]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part four]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part five]",
+       "[One sentence.]"
+      ],
+      [
+       "[Part six]",
+       "[One sentence.]"
+      ]
+     ]
+    },
+    {
+     "kind": "checks",
+     "tone": "soft",
+     "title": "Made for you if…",
+     "items": [
+      "[First sign]",
+      "[Second sign]",
+      "[Third sign]"
+     ],
+     "media": "[A page of the files]"
+    },
+    {
+     "kind": "guarantee",
+     "title": "[14 days] to try it",
+     "text": "[Your refund promise.]"
+    },
+    {
+     "kind": "faq",
+     "title": "Questions",
+     "items": [
+      [
+       "[Which apps open the files?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Can I use them for clients?]",
+       "[Your licence, in plain words.]"
+      ]
+     ]
+    },
+    {
+     "kind": "cta",
+     "title": "Get the files now",
+     "cta": "Download – [your price]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add [the extra pack] for {price}",
+    "text": "[One line on the extra pack.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Your download",
+     "points": [
+      "[What they get]",
+      "[Instant download]",
+      "[Your licence]"
+     ],
+     "note": "Secure payment"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "upsell",
+   "title": "Full bundle",
+   "offer": {
+    "mode": "percent",
+    "value": 40
+   },
+   "sections": [
+    {
+     "kind": "upsell",
+     "title": "Get the full bundle",
+     "text": "[What the full bundle adds, and why it is cheaper here.]",
+     "items": [
+      "[Everything in the other packs]",
+      "[Future updates]",
+      "[Only at this price now]"
+     ],
+     "yes": "Yes, upgrade my order",
+     "no": "No thanks"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Your files are ready",
+     "text": "[Where the download link is, and what to open first.]",
+     "items": [
+      [
+       "Download",
+       "[Link in your email and below.]"
+      ],
+      [
+       "Start here",
+       "[The first file to open.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

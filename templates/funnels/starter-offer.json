@@ -1,0 +1,139 @@
+{
+ "id": "starter-offer",
+ "order": 5,
+ "name": "Guide and starter offer",
+ "goal": "leads",
+ "look": "clean",
+ "tier": "free",
+ "text": "Free guide first, then a small paid offer on the next page, checkout and thank you.",
+ "palette": "ocean",
+ "fonts": {
+  "head": "jost",
+  "body": "jost"
+ },
+ "style": {
+  "radius": 14,
+  "button": 10,
+  "weight": 600,
+  "tracking": -0.01
+ },
+ "steps": [
+  {
+   "type": "optin",
+   "title": "Free guide",
+   "sections": [
+    {
+     "kind": "optin",
+     "variant": "card",
+     "tone": "soft",
+     "badge": "Free guide",
+     "title": "[The free guide that solves one problem]",
+     "text": "[One sentence on the problem and the result.]",
+     "button": "Get the free guide",
+     "note": "No spam. One click to unsubscribe."
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "sales",
+   "title": "Starter offer",
+   "sections": [
+    {
+     "kind": "bar",
+     "brand": "[Your brand]",
+     "note": "Your guide is in your inbox"
+    },
+    {
+     "kind": "hero",
+     "variant": "split",
+     "tone": "plain",
+     "badge": "One-time offer",
+     "title": "[Go further with the starter kit] for [small price]",
+     "text": "[Why this small offer is the natural next step after the guide.]",
+     "points": [
+      "[What is in the kit]",
+      "[What they can do with it this week]",
+      "[Why it is priced this low]"
+     ],
+     "cta": "Get the starter kit",
+     "media": "[Picture of the kit]"
+    },
+    {
+     "kind": "checks",
+     "tone": "soft",
+     "title": "Made for you if…",
+     "items": [
+      "[First sign it is for them]",
+      "[Second sign]",
+      "[Third sign]"
+     ],
+     "media": "[A picture of the result]",
+     "side": "left"
+    },
+    {
+     "kind": "cta",
+     "tone": "dark",
+     "title": "[Small price], once",
+     "text": "[Your refund promise.]",
+     "cta": "Get the starter kit"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add [the bonus] for {price}",
+    "text": "[One line on the bonus.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Your starter kit",
+     "points": [
+      "[What they get]",
+      "[Instant access]"
+     ],
+     "note": "Secure payment · [Your refund promise]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Thank you!",
+     "text": "[Where to find the kit, and the first thing to do.]",
+     "items": [
+      [
+       "Open the kit",
+       "[Where it is.]"
+      ],
+      [
+       "Do step one",
+       "[The first small action.]"
+      ],
+      [
+       "Reply to my email",
+       "[Tell me how it goes.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

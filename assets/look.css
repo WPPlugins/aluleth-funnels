@@ -1,0 +1,52 @@
+/* Aluleth Funnels – pages made from a template (0.5): colours, fonts and corners come from the template, our parts follow them */
+body.alfn-has-look{background:var(--alfn-bg);color:var(--alfn-ink)}
+.alfn-has-look .alfn-main{padding:0;font-family:var(--alfn-font-body,inherit)}
+.alfn-has-look .alfn-main .alfn-content{padding-left:0;padding-right:0}
+.alfn-has-look .alfn-content>.alignfull{margin-left:0!important;margin-right:0!important;max-width:none!important;width:100%}
+.alfn-has-look .alfn-content>*{margin-block-start:0;margin-block-end:0}
+.alfn-has-look .alfn-s.alignfull{margin-block-start:0!important;margin-block-end:0!important}
+.alfn-s{box-sizing:border-box}
+.alfn-stack{display:flex!important;flex-direction:column;gap:var(--alfn-g,16px)}
+.alfn-stack>.wp-block-group__inner-container{display:flex;flex-direction:column;gap:var(--alfn-g,16px);width:100%}
+.alfn-stack>*,.alfn-stack>.wp-block-group__inner-container>*{margin-top:0!important;margin-bottom:0!important;width:100%;box-sizing:border-box}
+.alfn-g-0{--alfn-g:0px}.alfn-g-4{--alfn-g:4px}.alfn-g-6{--alfn-g:6px}.alfn-g-8{--alfn-g:8px}.alfn-g-12{--alfn-g:12px}.alfn-g-14{--alfn-g:14px}.alfn-g-16{--alfn-g:16px}.alfn-g-18{--alfn-g:18px}.alfn-g-20{--alfn-g:20px}.alfn-g-24{--alfn-g:24px}.alfn-g-28{--alfn-g:28px}.alfn-g-32{--alfn-g:32px}.alfn-g-36{--alfn-g:36px}.alfn-g-40{--alfn-g:40px}.alfn-g-48{--alfn-g:48px}.alfn-g-56{--alfn-g:56px}
+.alfn-s :is(h1,h2,h3,h4,h5,h6,p,ul,ol,details){margin-top:0;margin-bottom:0}
+.alfn-s .wp-block-columns{margin-top:0;margin-bottom:0}
+.alfn-has-look .elementor-widget-text-editor p:first-child{margin-top:0}
+.alfn-has-look .elementor-widget-text-editor p:last-child{margin-bottom:0}
+.alfn-s *{box-sizing:border-box}
+.alfn-badge{display:inline-block;border-radius:999px;padding:6px 12px!important;font-size:13px!important;font-weight:800;line-height:1.3!important;margin:0!important;letter-spacing:.01em}
+.alfn-media{background-size:cover;background-position:center;overflow:hidden}
+.alfn-media p{opacity:.75;margin:0}
+.alfn-box--lift{box-shadow:0 18px 40px rgba(14,17,22,.14)}
+.wp-block-columns.alfn-equal>.wp-block-column{display:flex;flex-direction:column}
+.wp-block-columns.alfn-equal>.wp-block-column>.alfn-box:only-child{flex:1}
+.alfn-s .wp-block-columns{margin-bottom:0}
+.alfn-faqs{display:flex;flex-direction:column}
+.alfn-faq{border-bottom:1px solid color-mix(in srgb,currentColor 18%,transparent);padding:18px 0;margin:0!important}
+.alfn-faq summary{font-weight:700;cursor:pointer;font-size:1.06em;font-family:var(--alfn-font-head,inherit)}
+.alfn-faq>:not(summary){margin-top:10px}
+.alfn-btn .wp-block-button__link{font-weight:800;font-family:var(--alfn-font-head,inherit);line-height:1.2}
+.alfn-btn--lg .wp-block-button__link{font-size:17px}
+.alfn-btn .wp-block-button__link:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+/* Our parts in a template page */
+.alfn-has-look .alfn-optin,.alfn-has-look .alfn-order,.alfn-has-look .alfn-calendar{border-color:var(--alfn-line);border-radius:var(--alfn-radius);background:var(--alfn-card);color:var(--alfn-ink)}
+.alfn-has-look .alfn-box .alfn-optin,.alfn-has-look .alfn-box .alfn-order{border:0;padding:0;margin:0;background:transparent}
+.alfn-has-look .alfn-optin input[type=text],.alfn-has-look .alfn-optin input[type=email]{background:#fff;color:#0E1116;border-color:var(--alfn-line);border-radius:calc(var(--alfn-radius) * .6)}
+.alfn-has-look .alfn-optin-button,.alfn-has-look .alfn-offer-yes,.alfn-has-look .alfn-next{background:var(--alfn-accent)!important;color:var(--alfn-accent-ink)!important;border-radius:var(--alfn-button)!important;font-family:var(--alfn-font-head,inherit);font-weight:800;border:0}
+.alfn-has-look .alfn-optin-button{min-height:52px;font-size:16px}
+.alfn-has-look .alfn-offer-box{max-width:none;text-align:left}
+.alfn-has-look .alfn-offer-box .wp-block-buttons{justify-content:flex-start}
+.alfn-has-look .alfn-offer-yes{min-height:56px;padding:16px 28px;font-size:17px}
+.alfn-has-look .alfn-checkout-wrap #place_order,.alfn-has-look .alfn-checkout-wrap .wc-block-components-checkout-place-order-button{background:var(--alfn-accent);color:var(--alfn-accent-ink);border-radius:var(--alfn-button)}
+.alfn-bump--template{border:2px dashed currentColor}
+.alfn-has-look .alfn-bump--template{border:2px dashed var(--alfn-accent);background:var(--alfn-soft);color:var(--alfn-ink);border-radius:var(--alfn-radius)}
+.alfn-has-look .alfn-bump--template .alfn-bump__tick{accent-color:var(--alfn-accent)}
+@media (max-width:781px){.alfn-s .wp-block-columns.is-not-stacked-on-mobile>.wp-block-column{flex-basis:auto!important}}
+.wp-block-button.alfn-btn--full{flex:1 1 100%;width:100%}
+.wp-block-button.alfn-btn--full .wp-block-button__link{display:block;width:100%;text-align:center;box-sizing:border-box}
+.alfn-ticks ul{list-style:none;padding-left:0;margin:0}
+.alfn-ticks ul>li{position:relative;padding-left:2em;margin:.6em 0}
+.alfn-ticks ul>li::before{content:"";position:absolute;left:0;top:.18em;width:1.35em;height:1.35em;border-radius:50%;background:currentColor;opacity:.13}
+.alfn-ticks ul>li::after{content:"";position:absolute;left:.5em;top:.4em;width:.36em;height:.7em;border:solid currentColor;border-width:0 .15em .15em 0;transform:rotate(45deg)}
+.alfn-ticks ol{margin:0;padding-left:1.3em}

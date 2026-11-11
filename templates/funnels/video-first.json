@@ -1,0 +1,128 @@
+{
+ "id": "video-first",
+ "order": 2,
+ "name": "Video first",
+ "goal": "course",
+ "look": "bold",
+ "tier": "free",
+ "text": "Short page built around one video and three points, for people who already know you. Checkout, then thank you.",
+ "palette": "ember",
+ "fonts": {
+  "head": "bricolage-grotesque",
+  "body": "dm-sans"
+ },
+ "style": {
+  "radius": 20,
+  "button": 999,
+  "weight": 700,
+  "tracking": -0.03
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Video page",
+   "sections": [
+    {
+     "kind": "hero",
+     "variant": "center",
+     "tone": "soft",
+     "badge": "Watch this first",
+     "title": "[A bold promise in a few words]",
+     "text": "[One sentence about the video: what they will see, and how long it takes.]",
+     "media": "[Your video – 16:9]"
+    },
+    {
+     "kind": "features",
+     "title": "Three things you get",
+     "style": "plain",
+     "items": [
+      [
+       "[First thing]",
+       "[One sentence.]"
+      ],
+      [
+       "[Second thing]",
+       "[One sentence.]"
+      ],
+      [
+       "[Third thing]",
+       "[One sentence.]"
+      ]
+     ]
+    },
+    {
+     "kind": "cta",
+     "tone": "accent",
+     "title": "Start today",
+     "text": "[Price, what is included, and your promise.]",
+     "cta": "Get instant access",
+     "note": "[Your refund promise]"
+    },
+    {
+     "kind": "faq",
+     "title": "Before you buy",
+     "items": [
+      [
+       "[A question people ask]",
+       "[Your answer.]"
+      ],
+      [
+       "[Another question]",
+       "[Your answer.]"
+      ],
+      [
+       "[How do I get access?]",
+       "[Your answer.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add the bonus lessons for {price}",
+    "text": "[One line on what the bonus lessons add.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Get instant access",
+     "text": "[One sentence on what happens after paying.]",
+     "note": "Secure payment · [Your refund promise]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Thank you – you are in",
+     "text": "[Where to watch, and what to do first.]",
+     "items": [
+      [
+       "Watch lesson 1",
+       "[Link and how long it takes.]"
+      ],
+      [
+       "Join the group",
+       "[Where people meet and ask questions.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

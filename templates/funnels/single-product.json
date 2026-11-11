@@ -1,0 +1,205 @@
+{
+ "id": "single-product",
+ "order": 6,
+ "name": "Single product",
+ "goal": "product",
+ "look": "photo",
+ "tier": "free",
+ "text": "Photo-led page for one physical product: pictures, benefits, bundles, questions. Accessory in one click after paying.",
+ "palette": "ink",
+ "colors": {
+  "accent": "#C2410C",
+  "tint": "#E7E2DF",
+  "soft": "#F6F4F3",
+  "line": "#E5E0DC"
+ },
+ "fonts": {
+  "head": "dm-sans",
+  "body": "dm-sans"
+ },
+ "style": {
+  "radius": 12,
+  "button": 10,
+  "weight": 700,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Product page",
+   "sections": [
+    {
+     "kind": "bar",
+     "brand": "[Your brand]",
+     "note": "[Free delivery from [an amount]]"
+    },
+    {
+     "kind": "hero",
+     "variant": "split",
+     "tone": "plain",
+     "badge": "[New]",
+     "title": "[Product name]",
+     "text": "[What it does better, in one line.]",
+     "points": [
+      "[Free delivery]",
+      "[2-year warranty]",
+      "[Ships in 24 h]"
+     ],
+     "cta": "Order now – [your price]",
+     "media": "[Product photo]"
+    },
+    {
+     "kind": "gallery",
+     "items": [
+      "[Photo in use]",
+      "[Close-up]",
+      "[In the box]"
+     ]
+    },
+    {
+     "kind": "features",
+     "tone": "soft",
+     "title": "Why people choose it",
+     "items": [
+      [
+       "[Benefit one]",
+       "[One sentence.]"
+      ],
+      [
+       "[Benefit two]",
+       "[One sentence.]"
+      ],
+      [
+       "[Benefit three]",
+       "[One sentence.]"
+      ]
+     ]
+    },
+    {
+     "kind": "offer",
+     "title": "Choose your pack",
+     "best": 1,
+     "items": [
+      [
+       "1 × [your product]",
+       "[your price]",
+       "[For yourself.]",
+       "Order 1"
+      ],
+      [
+       "2 × [your product]",
+       "[your price]",
+       "[One to share. You save [an amount].]",
+       "Order 2"
+      ],
+      [
+       "3 × [your product]",
+       "[your price]",
+       "[For the whole family.]",
+       "Order 3"
+      ]
+     ],
+     "note": "Choose the quantity on the next page."
+    },
+    {
+     "kind": "quotes",
+     "title": "Reviews",
+     "count": 2
+    },
+    {
+     "kind": "faq",
+     "title": "Questions",
+     "items": [
+      [
+       "[When will it arrive?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Can I return it?]",
+       "[Your answer.]"
+      ],
+      [
+       "[How do I care for it?]",
+       "[Your answer.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add a spare [a spare part] for {price}",
+    "text": "[Why a spare helps.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Your order",
+     "text": "[Delivery times and your return promise.]",
+     "note": "Secure payment · [Free returns within [30] days]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "upsell",
+   "title": "Accessory offer",
+   "offer": {
+    "mode": "percent",
+    "value": 20
+   },
+   "sections": [
+    {
+     "kind": "upsell",
+     "title": "Complete it with [the matching accessory]",
+     "media": "[Accessory photo]",
+     "text": "[One sentence: why it goes with what they just bought.]",
+     "items": [
+      "[Ships in the same parcel]",
+      "[Only at this price now]"
+     ],
+     "yes": "Yes, add it to my parcel",
+     "no": "No thanks"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Thank you for your order",
+     "text": "[When it ships and how they can follow it.]",
+     "items": [
+      [
+       "We prepare your parcel",
+       "[Within [24] hours.]"
+      ],
+      [
+       "You get the tracking link",
+       "[By email.]"
+      ],
+      [
+       "Questions?",
+       "[How to reach you.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

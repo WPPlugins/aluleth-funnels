@@ -1,0 +1,95 @@
+{
+ "id": "store-checkout",
+ "order": 8,
+ "name": "Store checkout",
+ "goal": "store",
+ "look": "clean",
+ "tier": "free",
+ "text": "A checkout for your whole shop cart with an order bump, a one-click offer and a thank-you page. Choose it in Settings.",
+ "palette": "blue",
+ "fonts": {
+  "head": "manrope",
+  "body": "manrope"
+ },
+ "style": {
+  "radius": 12,
+  "button": 10,
+  "weight": 800,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add [a best-seller] for {price}",
+    "text": "[One line on why people add it.]"
+   },
+   "sections": [
+    {
+     "kind": "bar",
+     "brand": "[Your shop]",
+     "note": "Secure checkout"
+    },
+    {
+     "kind": "checkout",
+     "title": "Checkout",
+     "text": "",
+     "note": "[Delivery and returns in one line]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "upsell",
+   "title": "One more thing",
+   "offer": {
+    "mode": "percent",
+    "value": 15
+   },
+   "sections": [
+    {
+     "kind": "upsell",
+     "title": "Add [this extra] to your order",
+     "media": "[Product photo]",
+     "text": "[One sentence on why it goes with their order.]",
+     "items": [
+      "[Same delivery]",
+      "[Only on this page]"
+     ],
+     "yes": "Yes, add it",
+     "no": "No thanks"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Thank you for your order",
+     "text": "[When it ships.]",
+     "items": [
+      [
+       "Tracking",
+       "[By email.]"
+      ],
+      [
+       "Questions",
+       "[How to reach you.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

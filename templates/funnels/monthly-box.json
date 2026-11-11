@@ -1,0 +1,165 @@
+{
+ "id": "monthly-box",
+ "order": 9,
+ "name": "Monthly box",
+ "goal": "subscription",
+ "look": "bold",
+ "tier": "free",
+ "text": "Bold, centred page for a box or a monthly plan: what is inside, how it works, plans, then checkout.",
+ "palette": "rose",
+ "fonts": {
+  "head": "outfit",
+  "body": "outfit"
+ },
+ "style": {
+  "radius": 20,
+  "button": 999,
+  "weight": 800,
+  "tracking": -0.03
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Box page",
+   "sections": [
+    {
+     "kind": "hero",
+     "variant": "center",
+     "tone": "plain",
+     "badge": "Monthly box",
+     "title": "[Something good every month]",
+     "text": "[What is in the box, and why it is worth it.]",
+     "cta": "Get my first box",
+     "media": "[Photo of the box]"
+    },
+    {
+     "kind": "gallery",
+     "tone": "soft",
+     "title": "What is inside",
+     "items": [
+      "[Item one]",
+      "[Item two]",
+      "[Item three]"
+     ]
+    },
+    {
+     "kind": "steps",
+     "title": "How it works",
+     "items": [
+      [
+       "Choose your plan",
+       "[Monthly, 3 months or as a gift.]"
+      ],
+      [
+       "We send it",
+       "[When it ships each month.]"
+      ],
+      [
+       "Pause any time",
+       "[How to pause or stop.]"
+      ]
+     ]
+    },
+    {
+     "kind": "offer",
+     "tone": "soft",
+     "title": "Pick your plan",
+     "best": 1,
+     "items": [
+      [
+       "Monthly",
+       "[your price]",
+       "[Stop any time.]",
+       "Choose monthly"
+      ],
+      [
+       "3 months",
+       "[your price]",
+       "[You save [an amount].]",
+       "Choose 3 months"
+      ],
+      [
+       "Gift",
+       "[your price]",
+       "[A box for someone you like.]",
+       "Give a box"
+      ]
+     ]
+    },
+    {
+     "kind": "faq",
+     "title": "Questions",
+     "items": [
+      [
+       "[When is it delivered?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Can I skip a month?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Can I stop?]",
+       "[Your answer.]"
+      ]
+     ]
+    },
+    {
+     "kind": "cta",
+     "title": "Your first box ships [the date]",
+     "cta": "Get my first box"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add [an extra treat] to your first box for {price}",
+    "text": "[One line on the extra.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Your first box",
+     "points": [
+      "[What is in the first box]",
+      "[Delivery date]",
+      "[Pause or stop any time]"
+     ],
+     "note": "Secure payment"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Your first box is on its way",
+     "text": "[When it ships, and how to manage the plan.]",
+     "items": [
+      [
+       "Delivery",
+       "[Date and how to follow it.]"
+      ],
+      [
+       "Your account",
+       "[Where to pause or change the plan.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

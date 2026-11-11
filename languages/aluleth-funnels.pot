@@ -1,0 +1,3499 @@
+# Copyright (C) 2026 Aluleth
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Aluleth Funnels 0.13.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aluleth-funnels\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-06T18:01:05+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: aluleth-funnels\n"
+
+#. Plugin Name of the plugin
+#. translators: 1: step name, 2: order number.
+#: aluleth-funnels.php
+#: includes/class-blocks.php:62
+#: includes/class-fluent-upsell.php:245
+#: includes/class-fluent-upsell.php:399
+#: includes/class-fluent-upsell.php:547
+#: includes/class-fluent-upsell.php:628
+#: includes/class-fluent-upsell.php:636
+#: includes/class-plugin.php:148
+#: includes/class-setup-steps.php:55
+msgid "Aluleth Funnels"
+msgstr ""
+
+#. Description of the plugin
+#: aluleth-funnels.php
+msgid "Sales funnels for WooCommerce and FluentCart on a visual canvas, with ready-made funnels: sales and opt-in pages, a checkout per funnel, order bumps, one-click upsells, thank-you pages, and the numbers of every step."
+msgstr ""
+
+#. Author of the plugin
+#: aluleth-funnels.php
+msgid "Aluleth"
+msgstr ""
+
+#. Author URI of the plugin
+#: aluleth-funnels.php
+msgid "https://profiles.wordpress.org/aluleth/"
+msgstr ""
+
+#: aluleth-funnels.php:84
+msgid "Aluleth Funnels needs a newer version of your other Aluleth plugins. Please update them."
+msgstr ""
+
+#: includes/class-actions.php:26
+#: includes/class-admin.php:253
+#: includes/class-ajax.php:24
+#: includes/class-screen-import.php:273
+#: includes/class-screen-library.php:548
+msgid "Sorry, you are not allowed to manage funnels."
+msgstr ""
+
+#: includes/class-actions.php:239
+msgid "Add a step first."
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-actions.php:256
+#, php-format
+msgid "This funnel sells with %s, which is not active."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-actions.php:260
+#, php-format
+msgid "Choose the product of “%s” first (or make it your store checkout in Funnels › Settings)."
+msgstr ""
+
+#: includes/class-actions.php:326
+#: includes/class-admin.php:157
+#: includes/class-funnels.php:544
+msgid "Unknown kind of step."
+msgstr ""
+
+#: includes/class-actions.php:643
+msgid "Sorry, only administrators can change these settings."
+msgstr ""
+
+#: includes/class-admin.php:75
+#: includes/class-plugin.php:234
+#: includes/class-screen-checkout.php:39
+#: includes/class-screen-import.php:88
+#: includes/class-screen-library.php:105
+#: includes/class-screen-library.php:591
+#: includes/class-screen-list.php:107
+#: includes/class-screen-settings.php:30
+#: includes/class-types.php:136
+msgid "Funnels"
+msgstr ""
+
+#: includes/class-admin.php:153
+#: includes/class-ajax.php:29
+#: includes/class-funnels.php:541
+#: includes/class-screen-canvas.php:204
+msgid "This funnel no longer exists."
+msgstr ""
+
+#: includes/class-admin.php:154
+#: includes/class-funnels.php:446
+#: includes/class-screen-library.php:582
+msgid "This step no longer exists."
+msgstr ""
+
+#: includes/class-admin.php:155
+#: includes/class-importer.php:62
+#: includes/class-importer.php:99
+#: includes/class-migrate.php:238
+#: includes/class-migrate.php:271
+msgid "The funnel could not be made."
+msgstr ""
+
+#: includes/class-admin.php:156
+msgid "The copy could not be made."
+msgstr ""
+
+#. translators: %d: most steps in a funnel.
+#: includes/class-admin.php:159
+#: includes/class-funnels.php:548
+#, php-format
+msgid "A funnel can have up to %d steps."
+msgstr ""
+
+#: includes/class-admin.php:160
+#: includes/class-funnels.php:704
+#: includes/class-funnels.php:805
+msgid "These steps can not be joined."
+msgstr ""
+
+#: includes/class-admin.php:161
+#: includes/class-funnels.php:712
+#: includes/class-funnels.php:811
+msgid "This would send buyers round in a circle."
+msgstr ""
+
+#: includes/class-admin.php:162
+msgid "The funnel can not go live yet: see what is left to do above."
+msgstr ""
+
+#: includes/class-admin.php:163
+msgid "The step could not be saved (the address may be taken)."
+msgstr ""
+
+#: includes/class-admin.php:164
+msgid "You need the right to publish, edit or delete pages for this."
+msgstr ""
+
+#: includes/class-admin.php:165
+msgid "Tick at least one funnel."
+msgstr ""
+
+#: includes/class-admin.php:166
+msgid "Saved, but the order bump stays off until you choose a product that is for sale."
+msgstr ""
+
+#: includes/class-admin.php:167
+#: includes/class-funnels.php:556
+msgid "This funnel already has the most one-click offers a funnel can have."
+msgstr ""
+
+#: includes/class-admin.php:168
+msgid "Saved, but choose a product that is sold once (not a subscription) for the offer."
+msgstr ""
+
+#: includes/class-admin.php:169
+#: includes/class-importer.php:29
+#: includes/class-importer.php:162
+#: includes/class-screen-library.php:314
+#: includes/class-screen-library.php:552
+msgid "This template does not exist."
+msgstr ""
+
+#: includes/class-admin.php:170
+#: includes/class-importer.php:46
+#: includes/class-importer.php:126
+#: includes/class-importer.php:171
+msgid "This page builder is not active on your site."
+msgstr ""
+
+#: includes/class-admin.php:171
+#: includes/class-importer.php:49
+#: includes/class-importer.php:174
+msgid "This template comes with Aluleth Funnels Pro."
+msgstr ""
+
+#: includes/class-admin.php:172
+msgid "Saved, but some ids were not kept: check their form (Meta: digits; Analytics 4: G-…; Google Ads: AW-…/label; TikTok: letters and digits)."
+msgstr ""
+
+#: includes/class-admin.php:180
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "Saved"
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "Could not save. Please reload the page."
+msgstr ""
+
+#: includes/class-admin.php:228
+msgid "Searching…"
+msgstr ""
+
+#: includes/class-admin.php:229
+msgid "No product found."
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "Add"
+msgstr ""
+
+#: includes/class-admin.php:231
+#: includes/class-screen-canvas.php:802
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:232
+#: includes/class-screen-canvas.php:800
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-admin.php:233
+msgid "Step moved."
+msgstr ""
+
+#: includes/class-admin.php:234
+msgid "Steps put in a row."
+msgstr ""
+
+#: includes/class-admin.php:235
+msgid "Last move undone."
+msgstr ""
+
+#: includes/class-admin.php:236
+msgid "Adding the step…"
+msgstr ""
+
+#: includes/class-admin.php:237
+msgid "Close the step settings"
+msgstr ""
+
+#: includes/class-admin.php:238
+msgid "Delete this? It can not be undone."
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-admin.php:240
+#, php-format
+msgid "Products found: %d"
+msgstr ""
+
+#: includes/class-admin.php:308
+msgid "Funnel made. Add the products to its checkout, edit the pages, then turn it on."
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "Saved."
+msgstr ""
+
+#: includes/class-admin.php:310
+msgid "The funnel is live."
+msgstr ""
+
+#: includes/class-admin.php:311
+msgid "The funnel is off: visitors no longer see its pages."
+msgstr ""
+
+#: includes/class-admin.php:312
+msgid "Copy made (as a draft)."
+msgstr ""
+
+#: includes/class-admin.php:313
+msgid "Deleted."
+msgstr ""
+
+#: includes/class-admin.php:314
+msgid "Step added."
+msgstr ""
+
+#: includes/class-admin.php:315
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:316
+msgid "Tracking of this funnel saved."
+msgstr ""
+
+#: includes/class-admin.php:317
+msgid "Funnel made from the template. Choose the products of the checkout and the offer, write your texts, then turn it on."
+msgstr ""
+
+#: includes/class-admin.php:318
+msgid "The page has its new design."
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-admin.php:350
+#, php-format
+msgid "This page is a step of the funnel “%s”."
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-admin.php:350
+msgid "Back to the funnel"
+msgstr ""
+
+#: includes/class-admin.php:376
+msgid "Period"
+msgstr ""
+
+#: includes/class-admin.php:378
+msgid "Last 7 days"
+msgstr ""
+
+#: includes/class-admin.php:379
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-admin.php:380
+msgid "Last 12 months"
+msgstr ""
+
+#: includes/class-admin.php:384
+#: includes/class-screen-library.php:189
+msgid "Show"
+msgstr ""
+
+#: includes/class-blocks.php:50
+msgid "Yes, send me tips and offers by email. I can unsubscribe at any time."
+msgstr ""
+
+#: includes/class-blocks.php:82
+msgid "Ticks"
+msgstr ""
+
+#: includes/class-blocks.php:287
+msgid "Yes, I want it"
+msgstr ""
+
+#: includes/class-blocks.php:289
+msgid "Join this step to a next step on the funnel canvas: the button shows up then."
+msgstr ""
+
+#: includes/class-blocks.php:329
+#: includes/class-render-html.php:276
+msgid "Send it to me"
+msgstr ""
+
+#: includes/class-blocks.php:334
+msgid "The opt-in form works on funnel steps only."
+msgstr ""
+
+#: includes/class-blocks.php:343
+msgid "Please check your email address."
+msgstr ""
+
+#: includes/class-blocks.php:344
+msgid "Too many tries from your connection. Please try again in a few minutes."
+msgstr ""
+
+#: includes/class-blocks.php:345
+msgid "This page was open for a long time. Please send the form again."
+msgstr ""
+
+#: includes/class-blocks.php:346
+msgid "Please choose an answer."
+msgstr ""
+
+#: includes/class-blocks.php:350
+msgid "Thank you! Check your inbox."
+msgstr ""
+
+#: includes/class-blocks.php:373
+msgid "Leave this empty"
+msgstr ""
+
+#: includes/class-blocks.php:375
+#: includes/class-render-html.php:276
+msgid "First name"
+msgstr ""
+
+#: includes/class-blocks.php:377
+#: includes/class-render-html.php:276
+#: includes/class-render-html.php:279
+msgid "Email"
+msgstr ""
+
+#: includes/class-blocks.php:465
+msgid "The store checkout of this step shows here: contact, address, payment, order summary and the pay button."
+msgstr ""
+
+#: includes/class-blocks.php:469
+msgid "The checkout block works on checkout steps only."
+msgstr ""
+
+#: includes/class-blocks.php:473
+msgid "The store of this funnel is not active."
+msgstr ""
+
+#: includes/class-blocks.php:476
+msgid "Choose the product of this checkout on the funnel canvas."
+msgstr ""
+
+#: includes/class-blocks.php:476
+#: includes/class-store-fluent.php:611
+#: includes/class-store-woo.php:487
+msgid "This offer can not be bought at the moment."
+msgstr ""
+
+#: includes/class-blocks.php:498
+msgid "Your product"
+msgstr ""
+
+#: includes/class-blocks.php:505
+msgid "Alex"
+msgstr ""
+
+#: includes/class-blocks.php:506
+#: includes/class-screen-canvas.php:128
+#: includes/class-screen-canvas.php:614
+msgid "Paid"
+msgstr ""
+
+#: includes/class-blocks.php:515
+msgid "Thank you! The details of your order are in the email we sent you."
+msgstr ""
+
+#: includes/class-blocks.php:517
+#: includes/class-offer-view.php:31
+#: includes/class-render-html.php:279
+#: assets/woo-blocks.js:194
+msgid "Your order"
+msgstr ""
+
+#. translators: %s: first name.
+#: includes/class-blocks.php:521
+#, php-format
+msgid "Thank you, %s!"
+msgstr ""
+
+#. translators: 1: order number, 2: status (Paid…).
+#: includes/class-blocks.php:524
+#, php-format
+msgid "Order %1$s · %2$s"
+msgstr ""
+
+#: includes/class-blocks.php:529
+#: includes/class-render-html.php:281
+msgid "Total"
+msgstr ""
+
+#. translators: 1: order number, 2: status (Paid…).
+#: includes/class-blocks.php:532
+#, php-format
+msgid "Added in one click: order %1$s · %2$s"
+msgstr ""
+
+#: includes/class-blocks.php:541
+msgid "The extra offer could not be paid, so it was not added. Nothing more was charged."
+msgstr ""
+
+#: includes/class-blocks.php:543
+msgid "Your extra offer is waiting for the payment provider to confirm the payment. You get a receipt by email once it is confirmed."
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/class-blocks.php:547
+#, php-format
+msgid "A receipt was sent to %s."
+msgstr ""
+
+#: includes/class-blocks.php:579
+#: includes/class-render-html.php:283
+msgid "Yes, add it to my order"
+msgstr ""
+
+#: includes/class-blocks.php:580
+#: includes/class-render-html.php:283
+msgid "No thanks"
+msgstr ""
+
+#: includes/class-blocks.php:584
+msgid "This block works on a one-click upsell step."
+msgstr ""
+
+#: includes/class-blocks.php:589
+msgid "Your offer"
+msgstr ""
+
+#: includes/class-blocks.php:596
+msgid "Choose the offered product on the funnel canvas: the buttons show up then."
+msgstr ""
+
+#: includes/class-blocks.php:603
+msgid "Regular price:"
+msgstr ""
+
+#: includes/class-blocks.php:605
+msgid "Your price:"
+msgstr ""
+
+#: includes/class-blocks.php:610
+msgid "Adding it to your order…"
+msgstr ""
+
+#: includes/class-blocks.php:610
+msgid "One moment…"
+msgstr ""
+
+#. translators: %s: payment method (PayPal…).
+#: includes/class-blocks.php:627
+#, php-format
+msgid "One click: it is charged to %s, the payment method you just used. Nothing to fill in again."
+msgstr ""
+
+#: includes/class-blocks.php:628
+msgid "One click: it is charged to the payment method you just used. Nothing to fill in again."
+msgstr ""
+
+#: includes/class-blocks.php:637
+msgid "Preview: the buttons work for buyers who have just paid in this funnel."
+msgstr ""
+
+#: includes/class-blocks.php:687
+msgid "Add calendar: give the event a title and a start date and time in the block settings."
+msgstr ""
+
+#: includes/class-blocks.php:725
+msgid "Add to Google Calendar"
+msgstr ""
+
+#: includes/class-blocks.php:726
+msgid "Apple Calendar or Outlook (.ics)"
+msgstr ""
+
+#: includes/class-checkout.php:33
+msgid "Last name"
+msgstr ""
+
+#: includes/class-checkout.php:34
+msgid "Contact"
+msgstr ""
+
+#: includes/class-checkout.php:38
+msgid "Company"
+msgstr ""
+
+#: includes/class-checkout.php:39
+#: includes/class-checkout.php:49
+msgid "Billing"
+msgstr ""
+
+#: includes/class-checkout.php:43
+msgid "Address, city, postcode"
+msgstr ""
+
+#: includes/class-checkout.php:44
+msgid "Billing. \"Only when needed\": asked only when something must be shipped."
+msgstr ""
+
+#: includes/class-checkout.php:48
+#: includes/class-screen-library.php:383
+msgid "Phone"
+msgstr ""
+
+#: includes/class-checkout.php:63
+msgid "Required"
+msgstr ""
+
+#: includes/class-checkout.php:64
+msgid "Optional"
+msgstr ""
+
+#: includes/class-checkout.php:65
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-checkout.php:66
+msgid "Only when needed"
+msgstr ""
+
+#: includes/class-checkout.php:67
+msgid "As in your store"
+msgstr ""
+
+#: includes/class-checkout.php:129
+msgid "Dashed box"
+msgstr ""
+
+#: includes/class-checkout.php:130
+msgid "Card with photo"
+msgstr ""
+
+#: includes/class-checkout.php:131
+msgid "Slim line"
+msgstr ""
+
+#: includes/class-checkout.php:132
+msgid "Your colours"
+msgstr ""
+
+#: includes/class-checkout.php:133
+msgid "Colours of the template"
+msgstr ""
+
+#: includes/class-checkout.php:144
+msgid "Just above the pay button"
+msgstr ""
+
+#: includes/class-checkout.php:145
+msgid "After the contact fields"
+msgstr ""
+
+#: includes/class-checkout.php:146
+msgid "In the order summary"
+msgstr ""
+
+#. translators: 1: product name, 2: price.
+#: includes/class-checkout.php:400
+#, php-format
+msgid "Yes, add %1$s for %2$s"
+msgstr ""
+
+#. translators: 1: funnel, 2: step, 3: live or off.
+#: includes/class-checkout.php:456
+#, php-format
+msgid "%1$s › %2$s (%3$s)"
+msgstr ""
+
+#. translators: 1: funnel, 2: step, 3: live or off.
+#: includes/class-checkout.php:456
+msgid "live"
+msgstr ""
+
+#. translators: 1: funnel, 2: step, 3: live or off.
+#: includes/class-checkout.php:456
+msgid "off"
+msgstr ""
+
+#: includes/class-design.php:839
+msgid "“[A real customer’s words, added by you once you have them.]”"
+msgstr ""
+
+#: includes/class-design.php:847
+msgid "[Name] · [what they bought]"
+msgstr ""
+
+#: includes/class-design.php:902
+msgid "Choose"
+msgstr ""
+
+#: includes/class-design.php:1000
+msgid "Our promise"
+msgstr ""
+
+#: includes/class-design.php:1172
+msgid "What you get"
+msgstr ""
+
+#: includes/class-design.php:1246
+msgid "Wait – your order is not finished"
+msgstr ""
+
+#: includes/class-design.php:1380
+#: includes/class-templates.php:134
+msgid "What happens next"
+msgstr ""
+
+#: includes/class-design.php:1490
+msgid "Before we start"
+msgstr ""
+
+#: includes/class-design.php:1522
+msgid "[Your video]"
+msgstr ""
+
+#: includes/class-design.php:1631
+msgid "© [Your brand] · [Legal notice] · [Privacy policy]"
+msgstr ""
+
+#: includes/class-fluent-checkout.php:92
+msgid "The special offer is for one item: we set it back to one. Please check your order and pay again."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:99
+#: includes/class-woo-checkout.php:1207
+#: includes/class-woo-checkout.php:1220
+msgid "The special offer in your order has changed and was taken out. Please check your order and pay again."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:437
+#: assets/woo-blocks.js:67
+msgid "Added to your order."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:438
+#: assets/woo-blocks.js:67
+msgid "Removed from your order."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:439
+#: assets/woo-blocks.js:69
+msgid "Sorry, this could not be changed. Please try again."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:532
+#: includes/class-fluent-checkout.php:550
+msgid "This offer is not available."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:590
+msgid "This product is not part of the offer."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:593
+#: includes/class-fluent-checkout.php:628
+msgid "This change is not possible here."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:597
+msgid "This product is not available."
+msgstr ""
+
+#: includes/class-fluent-checkout.php:639
+#: includes/class-fluent-checkout.php:652
+#: includes/class-fluent-checkout.php:657
+msgid "Please reload the page and try again."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-fluent-upsell.php:234
+#: includes/class-woo-upsell.php:343
+#, php-format
+msgid "Funnel offer “%s” accepted in one click."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-fluent-upsell.php:236
+#: includes/class-woo-upsell.php:345
+#, php-format
+msgid "Funnel offer “%s” declined."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-fluent-upsell.php:238
+#: includes/class-woo-upsell.php:347
+#, php-format
+msgid "Funnel offer “%s” accepted; waiting for the payment provider to confirm the payment."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-fluent-upsell.php:240
+#: includes/class-woo-upsell.php:349
+#, php-format
+msgid "Funnel offer “%s” accepted, but the payment did not go through."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-fluent-upsell.php:242
+#: includes/class-woo-upsell.php:351
+#, php-format
+msgid "Funnel offer “%s” not shown: this payment can not be charged again in one click."
+msgstr ""
+
+#. translators: %s: payment method.
+#: includes/class-fluent-upsell.php:311
+#: includes/class-woo-upsell.php:399
+#, php-format
+msgid "%s can not charge an offer in one click."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:315
+#: includes/class-woo-upsell.php:403
+msgid "The offered product is not for sale."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:318
+msgid "Subscriptions can not be offered in one click yet."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:327
+#: includes/class-woo-upsell.php:407
+msgid "The offer price is 0."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:346
+#: includes/class-woo-upsell.php:425
+msgid "This offer was already answered."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:354
+#: includes/class-fluent-upsell.php:355
+#: includes/class-woo-upsell.php:431
+#: includes/class-woo-upsell.php:432
+msgid "The order for the offer is missing."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:431
+msgid "Order status updated"
+msgstr ""
+
+#: includes/class-fluent-upsell.php:432
+msgid "The one-click offer was not paid: order canceled."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:542
+#: includes/class-woo-upsell.php:497
+#: includes/class-woo-upsell.php:507
+#: includes/class-woo-upsell.php:550
+#: includes/class-woo-upsell.php:555
+msgid "The order for the offer could not be made."
+msgstr ""
+
+#. translators: 1: step name, 2: order number.
+#: includes/class-fluent-upsell.php:547
+#: includes/class-woo-upsell.php:541
+#, php-format
+msgid "One-click offer “%1$s”, after order #%2$s."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:628
+#: includes/class-fluent-upsell.php:636
+#: includes/class-woo-upsell.php:754
+#: includes/class-woo-upsell.php:761
+msgid "The payment provider has still not confirmed this payment. Check it in your payment account before sending anything."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:716
+#: includes/class-woo-upsell.php:833
+msgid "PayPal could not be asked right now."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:719
+#: includes/class-woo-upsell.php:836
+msgid "PayPal did not keep this buyer’s PayPal account (paid by card, refused in PayPal, or your PayPal account can not keep payment methods)."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:776
+#: includes/class-woo-upsell.php:884
+msgid "PayPal did not keep this buyer’s PayPal account."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:823
+msgid "Yes, for buyers who pay with their PayPal account (PayPal asks them to keep it for this shop). Card payments skip the offer."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:823
+msgid "Update FluentCart to charge offers with PayPal."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:823
+msgid "PayPal is not turned on in FluentCart."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:828
+#: includes/class-woo-upsell.php:1040
+msgid "Coming in a next version."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:831
+msgid "Offline payments, Paddle and others"
+msgstr ""
+
+#: includes/class-fluent-upsell.php:833
+#: includes/class-woo-upsell.php:1045
+msgid "They can not charge again without the buyer: the offer is skipped."
+msgstr ""
+
+#: includes/class-fluent-upsell.php:840
+#: includes/class-woo-upsell.php:1052
+msgid "Yes (added by another plugin)."
+msgstr ""
+
+#: includes/class-funnels.php:57
+msgid "Sales or landing page"
+msgstr ""
+
+#: includes/class-funnels.php:58
+msgid "present the offer"
+msgstr ""
+
+#: includes/class-funnels.php:61
+#: includes/class-funnels.php:206
+msgid "Opt-in"
+msgstr ""
+
+#: includes/class-funnels.php:62
+msgid "get the email address"
+msgstr ""
+
+#: includes/class-funnels.php:65
+#: includes/class-funnels.php:207
+#: includes/class-screen-import.php:164
+#: includes/class-templates.php:32
+#: includes/class-templates.php:50
+#: includes/class-templates.php:58
+#: includes/class-templates.php:66
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-funnels.php:66
+msgid "WooCommerce or FluentCart"
+msgstr ""
+
+#: includes/class-funnels.php:69
+msgid "One-click upsell"
+msgstr ""
+
+#: includes/class-funnels.php:70
+msgid "an offer after payment, no new payment form"
+msgstr ""
+
+#: includes/class-funnels.php:73
+#: includes/class-screen-import.php:167
+msgid "Thank-you page"
+msgstr ""
+
+#: includes/class-funnels.php:74
+msgid "order details, next steps"
+msgstr ""
+
+#: includes/class-funnels.php:205
+#: includes/class-templates.php:31
+msgid "Sales page"
+msgstr ""
+
+#: includes/class-funnels.php:208
+msgid "Upsell"
+msgstr ""
+
+#: includes/class-funnels.php:209
+#: includes/class-templates.php:33
+#: includes/class-templates.php:51
+#: includes/class-templates.php:59
+#: includes/class-templates.php:67
+msgid "Thank you"
+msgstr ""
+
+#: includes/class-funnels.php:226
+#: includes/class-library.php:74
+msgid "Block editor"
+msgstr ""
+
+#: includes/class-funnels.php:228
+#: includes/class-library.php:80
+msgid "Elementor"
+msgstr ""
+
+#: includes/class-funnels.php:348
+#: includes/class-screen-import.php:88
+#: includes/class-screen-library.php:105
+msgid "New funnel"
+msgstr ""
+
+#: includes/class-funnels.php:556
+msgid "This funnel already has its one-click offer."
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-funnels.php:1021
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-importer.php:166
+msgid "This page is made for another kind of step."
+msgstr ""
+
+#: includes/class-library.php:37
+msgid "Sell a course"
+msgstr ""
+
+#: includes/class-library.php:38
+msgid "Lead magnet"
+msgstr ""
+
+#: includes/class-library.php:39
+msgid "Webinar or live event"
+msgstr ""
+
+#: includes/class-library.php:40
+msgid "Physical product"
+msgstr ""
+
+#: includes/class-library.php:41
+msgid "Digital product"
+msgstr ""
+
+#: includes/class-library.php:42
+msgid "Subscription or membership"
+msgstr ""
+
+#: includes/class-library.php:43
+msgid "Coaching or service"
+msgstr ""
+
+#: includes/class-library.php:44
+msgid "Software or app"
+msgstr ""
+
+#: includes/class-library.php:45
+#: includes/class-screen-settings.php:44
+#: includes/class-setup-steps.php:369
+msgid "Store checkout"
+msgstr ""
+
+#: includes/class-library.php:56
+msgid "Clean"
+msgstr ""
+
+#: includes/class-library.php:57
+msgid "Bold"
+msgstr ""
+
+#: includes/class-library.php:58
+msgid "Dark"
+msgstr ""
+
+#: includes/class-library.php:59
+msgid "Playful"
+msgstr ""
+
+#: includes/class-library.php:60
+msgid "Minimal"
+msgstr ""
+
+#: includes/class-library.php:61
+msgid "Photo-led"
+msgstr ""
+
+#: includes/class-look.php:101
+msgid "Blue"
+msgstr ""
+
+#: includes/class-look.php:117
+msgid "Ember"
+msgstr ""
+
+#: includes/class-look.php:133
+msgid "Plum"
+msgstr ""
+
+#: includes/class-look.php:149
+msgid "Night"
+msgstr ""
+
+#: includes/class-look.php:165
+msgid "Rose"
+msgstr ""
+
+#: includes/class-look.php:181
+msgid "Ink"
+msgstr ""
+
+#: includes/class-look.php:197
+msgid "Violet"
+msgstr ""
+
+#: includes/class-look.php:213
+msgid "Ocean"
+msgstr ""
+
+#: includes/class-look.php:474
+msgid "Aluleth Funnels (on your site)"
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-migrate-cartflows.php:117
+#, php-format
+msgid "“%s” was switched off in CartFlows: not imported."
+msgstr ""
+
+#: includes/class-migrate-cartflows.php:160
+msgid "CartFlows drew this page with its “instant” layout (no page to copy): it gets our starter page."
+msgstr ""
+
+#: includes/class-migrate-cartflows.php:173
+#: includes/class-migrate-funnelkit.php:139
+msgid "A discount set on a product line is not kept: use a coupon on the checkout instead."
+msgstr ""
+
+#: includes/class-migrate-cartflows.php:194
+#: includes/class-migrate-wpfunnels.php:239
+msgid "No product found for this offer: choose it on the canvas."
+msgstr ""
+
+#: includes/class-migrate-cartflows.php:209
+msgid "CartFlows made a free order for each sign-up; here the opt-in adds the person to your contacts instead."
+msgstr ""
+
+#: includes/class-migrate-cartflows.php:259
+msgid "An order bump without a product was left out."
+msgstr ""
+
+#: includes/class-migrate-funnelkit.php:177
+msgid "An upsell group without offers was left out."
+msgstr ""
+
+#. translators: %s: kind of step in FunnelKit.
+#: includes/class-migrate-funnelkit.php:184
+#, php-format
+msgid "A “%s” step can’t be made here: left out."
+msgstr ""
+
+#: includes/class-migrate-funnelkit.php:231
+msgid "One-click offers follow their order (yes or no → the next one): check their paths on the canvas."
+msgstr ""
+
+#: includes/class-migrate-funnelkit.php:266
+msgid "The product of this offer could not be read (FunnelKit Pro data): choose it on the canvas."
+msgstr ""
+
+#. translators: %s: order bump name.
+#: includes/class-migrate-funnelkit.php:300
+#, php-format
+msgid "The order bump “%s” could not be read (FunnelKit Pro data): add it again on the checkout."
+msgstr ""
+
+#: includes/class-migrate-wpfunnels.php:139
+msgid "Its conditional steps are not imported: the funnel follows their “yes” side. Aluleth Funnels Pro has conditions to add back on the canvas."
+msgstr ""
+
+#: includes/class-migrate-wpfunnels.php:216
+msgid "The discount on the main product is not kept: use a coupon on the checkout instead."
+msgstr ""
+
+#: includes/class-migrate.php:167
+msgid "This kind of step can’t be made here: the step before it leads to the step after it."
+msgstr ""
+
+#: includes/class-migrate.php:170
+msgid "A downsell becomes a one-click offer, shown to the buyers who said no to the offer before it."
+msgstr ""
+
+#. translators: %d: most one-click offers in a funnel.
+#: includes/class-migrate.php:176
+#, php-format
+msgid "Not imported: a funnel has at most %d one-click offers. The step before it leads to the step after it."
+msgstr ""
+
+#: includes/class-migrate.php:179
+msgid "a copy of its page"
+msgstr ""
+
+#: includes/class-migrate.php:179
+msgid "our starter page"
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-migrate.php:182
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: coupon code.
+#: includes/class-migrate.php:186
+#, php-format
+msgid "coupon “%s”"
+msgstr ""
+
+#. translators: %d: number of order bumps.
+#: includes/class-migrate.php:191
+#, php-format
+msgid "%d order bump"
+msgid_plural "%d order bumps"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: order bumps used at once.
+#: includes/class-migrate.php:194
+#, php-format
+msgid "The order bumps after the first %d are imported switched off."
+msgstr ""
+
+#: includes/class-migrate.php:198
+msgid "Its “no thanks” path becomes the same as “yes”."
+msgstr ""
+
+#: includes/class-migrate.php:203
+msgid "This was the store checkout of the other plugin: it is imported as a normal funnel. Choose it in Funnels › Settings when you are ready."
+msgstr ""
+
+#. translators: 1: step name, 2: reason.
+#: includes/class-migrate.php:263
+#, php-format
+msgid "“%1$s” could not be made: %2$s"
+msgstr ""
+
+#. translators: %d: product id.
+#: includes/class-migrate.php:959
+#, php-format
+msgid "Product #%d no longer exists in the store: left out."
+msgstr ""
+
+#: includes/class-migrate.php:984
+msgid "You can’t read its page: it gets our starter page."
+msgstr ""
+
+#: includes/class-migrate.php:988
+msgid "Pages are copied only by people allowed to publish any HTML (administrators): it gets our starter page."
+msgstr ""
+
+#. translators: %s: page builder name.
+#: includes/class-migrate.php:994
+#, php-format
+msgid "Its page was made with %s, which can’t be copied here: it gets our starter page."
+msgstr ""
+
+#: includes/class-offer-view.php:31
+#: assets/woo-blocks.js:194
+msgid "Choose your option"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-offer-view.php:45
+#: assets/woo-blocks.js:168
+#, php-format,js-format
+msgid "Quantity of %s"
+msgstr ""
+
+#: includes/class-plugin.php:83
+msgid "Funnels: make, change and turn on funnels, see their numbers"
+msgstr ""
+
+#: includes/class-plugin.php:85
+msgid "Editing the step pages also needs the right to edit pages."
+msgstr ""
+
+#: includes/class-plugin.php:99
+msgid "Aluleth Funnels: funnels, their pages and numbers"
+msgstr ""
+
+#: includes/class-plugin.php:100
+msgid "Deleted with the plugin. Orders stay in your store."
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-plugin.php:117
+#, php-format
+msgid "Signed up in the funnel %s"
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-plugin.php:119
+#, php-format
+msgid "Bought in the funnel %s"
+msgstr ""
+
+#. translators: %s: funnel name.
+#: includes/class-plugin.php:121
+#, php-format
+msgid "Took the one-click offer in the funnel %s"
+msgstr ""
+
+#: includes/class-plugin.php:134
+msgid "Aluleth Funnels orders"
+msgstr ""
+
+#: includes/class-plugin.php:180
+msgid "Funnel orders"
+msgstr ""
+
+#: includes/class-plugin.php:184
+msgid "Funnel"
+msgstr ""
+
+#: includes/class-plugin.php:188
+msgid "Store and order"
+msgstr ""
+
+#: includes/class-plugin.php:192
+#: includes/class-screen-list.php:137
+msgid "Status"
+msgstr ""
+
+#: includes/class-plugin.php:196
+msgid "Date"
+msgstr ""
+
+#: includes/class-render-html.php:279
+msgid "Contact and payment"
+msgstr ""
+
+#: includes/class-render-html.php:279
+#: includes/class-screen-canvas.php:779
+msgid "Name"
+msgstr ""
+
+#: includes/class-render-html.php:279
+msgid "Card or PayPal"
+msgstr ""
+
+#: includes/class-render-html.php:279
+#: includes/class-render-html.php:281
+msgid "[Your product]"
+msgstr ""
+
+#: includes/class-render-html.php:279
+msgid "Yes, add [the extra] for [your price]"
+msgstr ""
+
+#: includes/class-render-html.php:279
+msgid "[One line on why it helps – the order bump.]"
+msgstr ""
+
+#: includes/class-render-html.php:279
+msgid "Pay now"
+msgstr ""
+
+#: includes/class-render-html.php:281
+msgid "Order [the number]"
+msgstr ""
+
+#: includes/class-render-html.php:285
+msgid "[Event name] · [date and time]"
+msgstr ""
+
+#: includes/class-render-html.php:285
+msgid "Add to my calendar"
+msgstr ""
+
+#: includes/class-screen-canvas.php:131
+#: includes/class-screen-canvas.php:621
+msgid "Took it"
+msgstr ""
+
+#: includes/class-screen-canvas.php:133
+#: includes/class-screen-canvas.php:616
+#: includes/class-screen-canvas.php:766
+#: includes/class-screen-list.php:238
+msgid "Signed up"
+msgstr ""
+
+#: includes/class-screen-canvas.php:133
+#: includes/class-screen-canvas.php:623
+msgid "Go on"
+msgstr ""
+
+#. translators: %s: percentage.
+#: includes/class-screen-canvas.php:138
+#, php-format
+msgid "%s paid"
+msgstr ""
+
+#. translators: %s: percentage.
+#: includes/class-screen-canvas.php:142
+#, php-format
+msgid "%s took it"
+msgstr ""
+
+#. translators: %s: percentage.
+#: includes/class-screen-canvas.php:146
+#, php-format
+msgid "%s signed up"
+msgstr ""
+
+#: includes/class-screen-canvas.php:204
+#: includes/class-screen-canvas.php:288
+#: includes/class-screen-checkout.php:28
+msgid "Back to the funnels"
+msgstr ""
+
+#. translators: %s: number of people.
+#: includes/class-screen-canvas.php:266
+#, php-format
+msgid "No thanks %s"
+msgstr ""
+
+#. translators: %s: number of people.
+#: includes/class-screen-canvas.php:266
+#, php-format
+msgid "Not charged %s"
+msgstr ""
+
+#: includes/class-screen-canvas.php:292
+msgid "Live"
+msgstr ""
+
+#: includes/class-screen-canvas.php:292
+#: includes/class-screen-list.php:224
+msgid "Draft"
+msgstr ""
+
+#: includes/class-screen-canvas.php:294
+msgid "Rename"
+msgstr ""
+
+#: includes/class-screen-canvas.php:298
+#: includes/class-screen-library.php:116
+#: includes/class-screen-library.php:510
+msgid "Funnel name"
+msgstr ""
+
+#: includes/class-screen-canvas.php:300
+#: includes/class-screen-canvas.php:982
+#: includes/class-screen-settings.php:102
+msgid "Save"
+msgstr ""
+
+#. translators: 1: store, 2: page builder, 3: number of steps.
+#: includes/class-screen-canvas.php:307
+#, php-format
+msgid "%1$s · %2$s · %3$d step"
+msgid_plural "%1$s · %2$s · %3$d steps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-canvas.php:323
+#: includes/class-screen-canvas.php:536
+msgid "Steps as a list"
+msgstr ""
+
+#: includes/class-screen-canvas.php:325
+msgid "Open the funnel"
+msgstr ""
+
+#: includes/class-screen-canvas.php:325
+#: includes/class-screen-library.php:289
+msgid "Preview"
+msgstr ""
+
+#: includes/class-screen-canvas.php:325
+#: includes/class-screen-canvas.php:761
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:331
+msgid "Live – turn off"
+msgstr ""
+
+#: includes/class-screen-canvas.php:331
+msgid "Turn on"
+msgstr ""
+
+#: includes/class-screen-canvas.php:337
+msgid "Before it can go live:"
+msgstr ""
+
+#: includes/class-screen-canvas.php:341
+msgid "Funnel canvas"
+msgstr ""
+
+#. translators: %s: number of days.
+#: includes/class-screen-canvas.php:346
+#, php-format
+msgid "Last %s day"
+msgid_plural "Last %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-canvas.php:349
+msgid "visits"
+msgstr ""
+
+#: includes/class-screen-canvas.php:351
+msgid "revenue"
+msgstr ""
+
+#: includes/class-screen-canvas.php:352
+msgid "per visitor"
+msgstr ""
+
+#: includes/class-screen-canvas.php:353
+msgid "orders"
+msgstr ""
+
+#: includes/class-screen-canvas.php:354
+msgid "from bump and offer"
+msgstr ""
+
+#: includes/class-screen-canvas.php:356
+msgid "sign-ups"
+msgstr ""
+
+#: includes/class-screen-canvas.php:358
+msgid "Numbers on the arrows: where people go next."
+msgstr ""
+
+#. translators: 1: step name, 2: step name.
+#: includes/class-screen-canvas.php:393
+#, php-format
+msgid "Add a step between %1$s and %2$s"
+msgstr ""
+
+#: includes/class-screen-canvas.php:428
+msgid "Start"
+msgstr ""
+
+#: includes/class-screen-canvas.php:430
+#: includes/class-screen-canvas.php:618
+msgid "End"
+msgstr ""
+
+#: includes/class-screen-canvas.php:442
+msgid "Open the settings of this step"
+msgstr ""
+
+#: includes/class-screen-canvas.php:460
+msgid "Edit page"
+msgstr ""
+
+#: includes/class-screen-canvas.php:472
+msgid "Design"
+msgstr ""
+
+#: includes/class-screen-canvas.php:478
+msgid "No step yet. Drag one from the list on the left, or click it."
+msgstr ""
+
+#: includes/class-screen-canvas.php:483
+msgid "Steps you can add"
+msgstr ""
+
+#: includes/class-screen-canvas.php:484
+msgid "Add a step"
+msgstr ""
+
+#: includes/class-screen-canvas.php:485
+msgid "Drag it onto the canvas, or click it: it goes after the selected step."
+msgstr ""
+
+#: includes/class-screen-canvas.php:515
+msgid "Zoom out"
+msgstr ""
+
+#: includes/class-screen-canvas.php:517
+msgid "Zoom in"
+msgstr ""
+
+#: includes/class-screen-canvas.php:519
+msgid "Fit"
+msgstr ""
+
+#: includes/class-screen-canvas.php:520
+msgid "Tidy up"
+msgstr ""
+
+#: includes/class-screen-canvas.php:521
+msgid "Undo"
+msgstr ""
+
+#: includes/class-screen-canvas.php:533
+msgid "Drag a step to move it. With the keyboard: Tab to a step, arrow keys to move it (Shift for bigger moves), Enter to open it."
+msgstr ""
+
+#: includes/class-screen-canvas.php:540
+#: includes/class-screen-import.php:217
+msgid "Step"
+msgstr ""
+
+#: includes/class-screen-canvas.php:541
+#: includes/class-screen-canvas.php:618
+msgid "Kind"
+msgstr ""
+
+#: includes/class-screen-canvas.php:542
+#: includes/class-screen-canvas.php:610
+#: includes/class-screen-canvas.php:764
+#: includes/class-screen-list.php:131
+#: includes/class-screen-list.php:237
+#: includes/class-screen-settings.php:96
+msgid "Visits"
+msgstr ""
+
+#: includes/class-screen-canvas.php:543
+msgid "Went on or bought"
+msgstr ""
+
+#: includes/class-screen-canvas.php:544
+#: includes/class-screen-canvas.php:614
+#: includes/class-screen-canvas.php:769
+#: includes/class-screen-list.php:240
+msgid "Revenue"
+msgstr ""
+
+#: includes/class-screen-canvas.php:545
+#: includes/class-screen-canvas.php:832
+msgid "Next step"
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-screen-canvas.php:555
+#, php-format
+msgid "if no: %s"
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-screen-canvas.php:557
+#, php-format
+msgid "if not charged: %s"
+msgstr ""
+
+#: includes/class-screen-canvas.php:582
+msgid "Delete this funnel"
+msgstr ""
+
+#: includes/class-screen-canvas.php:583
+msgid "Its pages and numbers are deleted; orders stay in your store."
+msgstr ""
+
+#: includes/class-screen-canvas.php:614
+#: includes/class-screen-canvas.php:621
+msgid "No product"
+msgstr ""
+
+#: includes/class-screen-canvas.php:616
+#: includes/class-screen-canvas.php:623
+msgid "People"
+msgstr ""
+
+#: includes/class-screen-canvas.php:618
+#: includes/class-screen-checkout.php:88
+msgid "Layout"
+msgstr ""
+
+#: includes/class-screen-canvas.php:618
+msgid "Page only"
+msgstr ""
+
+#: includes/class-screen-canvas.php:618
+msgid "Theme"
+msgstr ""
+
+#: includes/class-screen-canvas.php:621
+#: includes/class-screen-checkout.php:182
+msgid "Shown"
+msgstr ""
+
+#: includes/class-screen-canvas.php:621
+#: includes/class-screen-checkout.php:189
+msgid "Added"
+msgstr ""
+
+#: includes/class-screen-canvas.php:634
+msgid "Buyer chooses one product"
+msgstr ""
+
+#: includes/class-screen-canvas.php:634
+msgid "Buyer gets every product"
+msgstr ""
+
+#: includes/class-screen-canvas.php:636
+msgid "quantity can change"
+msgstr ""
+
+#. translators: %d: number of order bumps on.
+#: includes/class-screen-canvas.php:640
+#, php-format
+msgid "%d order bump on"
+msgid_plural "%d order bumps on"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of order bumps on.
+#: includes/class-screen-canvas.php:640
+msgid "order bump on"
+msgstr ""
+
+#. translators: %d: number of order bumps on.
+#: includes/class-screen-canvas.php:640
+msgid "no order bump"
+msgstr ""
+
+#: includes/class-screen-canvas.php:659
+#: includes/class-screen-checkout.php:280
+msgid "Store price"
+msgstr ""
+
+#: includes/class-screen-canvas.php:660
+#: includes/class-screen-checkout.php:281
+msgid "% off"
+msgstr ""
+
+#: includes/class-screen-canvas.php:661
+#: includes/class-screen-checkout.php:282
+msgid "Amount off"
+msgstr ""
+
+#: includes/class-screen-canvas.php:662
+#: includes/class-screen-checkout.php:283
+msgid "Fixed price"
+msgstr ""
+
+#: includes/class-screen-canvas.php:674
+msgid "The offer"
+msgstr ""
+
+#: includes/class-screen-canvas.php:675
+#: includes/class-screen-checkout.php:266
+msgid "Product (ID)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:677
+#: includes/class-screen-checkout.php:268
+msgid "Not for sale at the moment."
+msgstr ""
+
+#: includes/class-screen-canvas.php:679
+#: includes/class-screen-canvas.php:807
+#: includes/class-screen-checkout.php:270
+msgid "Find a product"
+msgstr ""
+
+#: includes/class-screen-canvas.php:680
+#: includes/class-screen-canvas.php:808
+#: includes/class-screen-checkout.php:271
+msgid "Name or SKU"
+msgstr ""
+
+#: includes/class-screen-canvas.php:681
+#: includes/class-screen-canvas.php:809
+#: includes/class-screen-checkout.php:272
+msgid "Products found"
+msgstr ""
+
+#: includes/class-screen-canvas.php:685
+msgid "Price"
+msgstr ""
+
+#: includes/class-screen-canvas.php:691
+msgid "Value"
+msgstr ""
+
+#: includes/class-screen-canvas.php:694
+msgid "A percentage, or an amount like 12.50. The offer is a separate order at this price (no tax or shipping added), refunded on its own."
+msgstr ""
+
+#. translators: %s: payment methods (PayPal…).
+#: includes/class-screen-canvas.php:699
+#, php-format
+msgid "Charged in one click with: %s. Buyers who paid another way skip this page."
+msgstr ""
+
+#: includes/class-screen-canvas.php:701
+#: includes/class-screen-canvas.php:709
+msgid "Payment check"
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-screen-canvas.php:707
+#, php-format
+msgid "None of your %s payment methods can charge this offer in one click yet."
+msgstr ""
+
+#: includes/class-screen-canvas.php:748
+msgid "Edit the page"
+msgstr ""
+
+#: includes/class-screen-canvas.php:760
+msgid "Choose a design"
+msgstr ""
+
+#: includes/class-screen-canvas.php:761
+msgid "View"
+msgstr ""
+
+#: includes/class-screen-canvas.php:766
+msgid "Paid orders"
+msgstr ""
+
+#: includes/class-screen-canvas.php:766
+msgid "Took the offer"
+msgstr ""
+
+#: includes/class-screen-canvas.php:766
+msgid "Went on"
+msgstr ""
+
+#: includes/class-screen-canvas.php:772
+msgid "Skipped (could not be charged in one click)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:781
+msgid "Address"
+msgstr ""
+
+#: includes/class-screen-canvas.php:785
+msgid "Products in this checkout"
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-screen-canvas.php:790
+#, php-format
+msgid "%s is not active."
+msgstr ""
+
+#: includes/class-screen-canvas.php:799
+msgid "(no longer for sale)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:812
+msgid "Add by product ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:814
+msgid "Coupon applied in this checkout (optional)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:818
+#: includes/class-screen-checkout.php:40
+msgid "Checkout options and order bump"
+msgstr ""
+
+#: includes/class-screen-canvas.php:836
+msgid "None (end of the funnel)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:847
+msgid "Buyers go there after paying (usually the thank-you page)."
+msgstr ""
+
+#: includes/class-screen-canvas.php:849
+msgid "Buyers who take the offer go there, and the others too unless you choose another step below."
+msgstr ""
+
+#: includes/class-screen-canvas.php:851
+msgid "Buyers go there whether they take the offer or not (usually the thank-you page)."
+msgstr ""
+
+#: includes/class-screen-canvas.php:865
+msgid "If they say no"
+msgstr ""
+
+#: includes/class-screen-canvas.php:866
+msgid "If they can not be charged"
+msgstr ""
+
+#: includes/class-screen-canvas.php:875
+msgid "The next step"
+msgstr ""
+
+#: includes/class-screen-canvas.php:875
+msgid "Same step as above"
+msgstr ""
+
+#: includes/class-screen-canvas.php:900
+msgid "Page layout"
+msgstr ""
+
+#: includes/class-screen-canvas.php:901
+msgid "Page only (no menu, header or footer of the theme)"
+msgstr ""
+
+#: includes/class-screen-canvas.php:902
+msgid "With the theme’s header and footer"
+msgstr ""
+
+#: includes/class-screen-canvas.php:905
+msgid "Save the step"
+msgstr ""
+
+#: includes/class-screen-canvas.php:921
+msgid "A/B tests of this step (up to 4 versions, the numbers say which one sells more): Aluleth Funnels Pro."
+msgstr ""
+
+#: includes/class-screen-canvas.php:926
+msgid "Delete this step"
+msgstr ""
+
+#. translators: %s: id or "none".
+#: includes/class-screen-canvas.php:952
+#, php-format
+msgid "The site’s (%s)"
+msgstr ""
+
+#. translators: %s: id or "none".
+#: includes/class-screen-canvas.php:952
+msgid "none set"
+msgstr ""
+
+#: includes/class-screen-canvas.php:953
+msgid "Another ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:954
+msgid "Off"
+msgstr ""
+
+#: includes/class-screen-canvas.php:959
+#: includes/class-setup-steps.php:379
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-screen-canvas.php:963
+msgid "Ad pixels of this funnel"
+msgstr ""
+
+#: includes/class-screen-canvas.php:966
+msgid "No pixel is set for the site yet:"
+msgstr ""
+
+#: includes/class-screen-canvas.php:967
+msgid "Settings › Tracking"
+msgstr ""
+
+#: includes/class-screen-canvas.php:970
+msgid "The site’s pixels"
+msgstr ""
+
+#: includes/class-screen-canvas.php:971
+msgid "Choose for this funnel"
+msgstr ""
+
+#: includes/class-screen-canvas.php:973
+msgid "Meta"
+msgstr ""
+
+#: includes/class-screen-canvas.php:974
+msgid "Meta pixel ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:974
+#: includes/class-screen-canvas.php:979
+#: includes/class-screen-settings.php:132
+#: includes/class-screen-settings.php:155
+msgid "Pixel ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:975
+#: includes/class-screen-settings.php:144
+msgid "Google"
+msgstr ""
+
+#: includes/class-screen-canvas.php:976
+#: includes/class-screen-settings.php:145
+msgid "Analytics 4 measurement ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:977
+msgid "Google Ads conversion ID and label"
+msgstr ""
+
+#: includes/class-screen-canvas.php:978
+#: includes/class-screen-settings.php:154
+msgid "TikTok"
+msgstr ""
+
+#: includes/class-screen-canvas.php:979
+msgid "TikTok pixel ID"
+msgstr ""
+
+#: includes/class-screen-canvas.php:981
+msgid "No tracking in this funnel"
+msgstr ""
+
+#: includes/class-screen-checkout.php:28
+msgid "This checkout step no longer exists."
+msgstr ""
+
+#: includes/class-screen-checkout.php:40
+msgid "Checkout options and order bumps"
+msgstr ""
+
+#: includes/class-screen-checkout.php:51
+msgid "View the checkout"
+msgstr ""
+
+#: includes/class-screen-checkout.php:52
+#: includes/class-screen-library.php:600
+msgid "Back to the canvas"
+msgstr ""
+
+#: includes/class-screen-checkout.php:60
+msgid "Products and choices"
+msgstr ""
+
+#: includes/class-screen-checkout.php:69
+msgid "No product in this checkout yet."
+msgstr ""
+
+#: includes/class-screen-checkout.php:71
+msgid "Change the products in the step panel"
+msgstr ""
+
+#: includes/class-screen-checkout.php:73
+msgid "With several products, the buyer…"
+msgstr ""
+
+#: includes/class-screen-checkout.php:74
+msgid "buys all of them"
+msgstr ""
+
+#: includes/class-screen-checkout.php:75
+msgid "chooses one of them (the first one is chosen to start with)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:77
+msgid "The buyer can change the quantity"
+msgstr ""
+
+#: includes/class-screen-checkout.php:89
+msgid "Two columns (order summary on the side)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:90
+msgid "One column (order summary on top)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:103
+msgid "Express pay buttons at the top (Apple Pay, Google Pay… when your payment plugins offer them)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:107
+msgid "Fields"
+msgstr ""
+
+#: includes/class-screen-checkout.php:109
+msgid "Email, first name and country are always asked. The other fields follow your WooCommerce settings unless you choose here, for this checkout only."
+msgstr ""
+
+#: includes/class-screen-checkout.php:111
+msgid "Field"
+msgstr ""
+
+#: includes/class-screen-checkout.php:111
+msgid "In this checkout"
+msgstr ""
+
+#: includes/class-screen-checkout.php:126
+msgid "FluentCart checkouts ask the fields set in FluentCart › Settings › Checkout fields."
+msgstr ""
+
+#: includes/class-screen-checkout.php:142
+msgid "Save the checkout"
+msgstr ""
+
+#: includes/class-screen-checkout.php:165
+#: includes/class-screen-import.php:165
+msgid "Order bumps"
+msgstr ""
+
+#: includes/class-screen-checkout.php:165
+msgid "Order bump"
+msgstr ""
+
+#. translators: %d: most bumps in one checkout.
+#: includes/class-screen-checkout.php:170
+#, php-format
+msgid "Up to %d bumps. They show together, in this order."
+msgstr ""
+
+#: includes/class-screen-checkout.php:183
+msgid "Taken"
+msgstr ""
+
+#. translators: %s: percentage of buyers.
+#: includes/class-screen-checkout.php:186
+#, php-format
+msgid "%s of buyers"
+msgstr ""
+
+#: includes/class-screen-checkout.php:197
+msgid "Add a bump"
+msgstr ""
+
+#: includes/class-screen-checkout.php:201
+msgid "When ticked, the product is added to the order. It is paid with the order, so it works with every payment method. The bump price only applies in this checkout."
+msgstr ""
+
+#. translators: 1: position, 2: product name.
+#: includes/class-screen-checkout.php:230
+msgid "New bump"
+msgstr ""
+
+#. translators: 1: position, 2: product name.
+#: includes/class-screen-checkout.php:230
+#, php-format
+msgid "Bump %1$d · %2$s"
+msgstr ""
+
+#. translators: 1: position, 2: product name.
+#: includes/class-screen-checkout.php:230
+msgid "no product yet"
+msgstr ""
+
+#. translators: 1: buyers who took it, 2: buyers who saw it, 3: percentage, 4: amount added.
+#: includes/class-screen-checkout.php:242
+#, php-format
+msgid "Taken by %1$s of %2$s buyers who saw it (%3$s) · added %4$s"
+msgstr ""
+
+#: includes/class-screen-checkout.php:246
+msgid "Position"
+msgstr ""
+
+#: includes/class-screen-checkout.php:252
+msgid "Delete this bump"
+msgstr ""
+
+#: includes/class-screen-checkout.php:259
+msgid "This bump has conditions made with Aluleth Funnels Pro (a separate plugin): it shows only while that plugin is active."
+msgstr ""
+
+#: includes/class-screen-checkout.php:262
+msgid "On (offer this product with a tick box)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:262
+msgid "Offer one more product with a tick box in this checkout"
+msgstr ""
+
+#: includes/class-screen-checkout.php:277
+msgid "Price in the bump"
+msgstr ""
+
+#: includes/class-screen-checkout.php:289
+msgid "Value (a percentage, or an amount like 12.50)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:294
+msgid "Headline (the tick box label)"
+msgstr ""
+
+#: includes/class-screen-checkout.php:295
+msgid "Yes, add {product} for {price}"
+msgstr ""
+
+#: includes/class-screen-checkout.php:296
+msgid "{product} and {price} are replaced by the product name and the bump price."
+msgstr ""
+
+#: includes/class-screen-checkout.php:297
+msgid "Text"
+msgstr ""
+
+#: includes/class-screen-checkout.php:300
+#: includes/class-screen-library.php:166
+msgid "Look"
+msgstr ""
+
+#: includes/class-screen-checkout.php:306
+msgid "Where"
+msgstr ""
+
+#: includes/class-screen-checkout.php:314
+msgid "When ticked, the product…"
+msgstr ""
+
+#: includes/class-screen-checkout.php:315
+msgid "is added to the order"
+msgstr ""
+
+#: includes/class-screen-checkout.php:316
+msgid "replaces the products of this checkout (an upgrade or a bundle)"
+msgstr ""
+
+#: includes/class-screen-import.php:44
+msgid "Templates"
+msgstr ""
+
+#: includes/class-screen-import.php:45
+#: includes/class-setup-steps.php:353
+msgid "With AI"
+msgstr ""
+
+#: includes/class-screen-import.php:46
+msgid "Import from another plugin"
+msgstr ""
+
+#: includes/class-screen-import.php:48
+msgid "Ways to start"
+msgstr ""
+
+#: includes/class-screen-import.php:69
+msgid "Describe your funnel, AI drafts it"
+msgstr ""
+
+#: includes/class-screen-import.php:77
+msgid "A whole funnel from a few sentences"
+msgstr ""
+
+#: includes/class-screen-import.php:77
+msgid "With Aluleth Funnels Pro, say what you sell and pick the products: the AI connected in Settings › Connectors writes the pages of one of our templates, the order bump and offers among your products (prices from your store), and the funnel emails. It is made as a draft, switched off."
+msgstr ""
+
+#: includes/class-screen-import.php:77
+msgid "AI funnels sell WooCommerce products, so they need WooCommerce. Funnels for FluentCart and funnels that collect leads without a store are made from a template or a blank funnel."
+msgstr ""
+
+#: includes/class-screen-import.php:110
+msgid "Bring your funnels from another plugin"
+msgstr ""
+
+#: includes/class-screen-import.php:122
+msgid "Your funnels are read from this site’s database, so the other plugin can be on or switched off. Their pages are copied in the same page builder with their checkout, opt-in, next-step and offer parts swapped for ours; the originals stay as they are. Stats, A/B history and orders stay in the other plugin. Imported funnels start switched off."
+msgstr ""
+
+#: includes/class-screen-import.php:124
+msgid "No funnel found"
+msgstr ""
+
+#: includes/class-screen-import.php:124
+msgid "No CartFlows, FunnelKit or WPFunnels funnel was found on this site. When one of them has funnels here, even switched off, they show up on this tab."
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-screen-import.php:139
+#, php-format
+msgid "%d funnel"
+msgid_plural "%d funnels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-import.php:142
+msgid "plugin on"
+msgstr ""
+
+#: includes/class-screen-import.php:142
+msgid "plugin off (its data is still here)"
+msgstr ""
+
+#: includes/class-screen-import.php:146
+#: includes/class-screen-import.php:305
+msgid "(no name)"
+msgstr ""
+
+#. translators: %d: number of steps.
+#: includes/class-screen-import.php:149
+#, php-format
+msgid "%d step"
+msgid_plural "%d steps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-import.php:154
+msgid "Imported already: open"
+msgstr ""
+
+#: includes/class-screen-import.php:160
+msgid "What each part becomes"
+msgstr ""
+
+#: includes/class-screen-import.php:162
+msgid "Landing or sales page"
+msgstr ""
+
+#: includes/class-screen-import.php:162
+msgid "Sales page (a copy of the page)"
+msgstr ""
+
+#: includes/class-screen-import.php:163
+msgid "Opt-in step, or a page with an opt-in form"
+msgstr ""
+
+#: includes/class-screen-import.php:163
+msgid "Opt-in with our form"
+msgstr ""
+
+#: includes/class-screen-import.php:164
+msgid "Checkout: products, quantities, coupon"
+msgstr ""
+
+#: includes/class-screen-import.php:165
+msgid "Order bumps: product, price, texts, place"
+msgstr ""
+
+#: includes/class-screen-import.php:166
+msgid "Upsells and downsells"
+msgstr ""
+
+#: includes/class-screen-import.php:166
+msgid "One-click offers and their paths"
+msgstr ""
+
+#: includes/class-screen-import.php:167
+msgid "Thank-you page with our order details"
+msgstr ""
+
+#: includes/class-screen-import.php:173
+msgid "Check first"
+msgstr ""
+
+#: includes/class-screen-import.php:175
+msgid "Import the ticked funnels"
+msgstr ""
+
+#: includes/class-screen-import.php:177
+msgid "Only people who can publish pages can import funnels (their steps are pages)."
+msgstr ""
+
+#: includes/class-screen-import.php:196
+msgid "Nothing was made yet. Here is what each funnel would become."
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-screen-import.php:201
+#, php-format
+msgid "%d funnel imported, switched off. The other plugin was not changed: switch it off when you are ready."
+msgid_plural "%d funnels imported, switched off. The other plugin was not changed: switch it off when you are ready."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-import.php:210
+msgid "Open on the canvas"
+msgstr ""
+
+#: includes/class-screen-import.php:217
+msgid "Becomes"
+msgstr ""
+
+#: includes/class-screen-import.php:217
+msgid "Notes"
+msgstr ""
+
+#: includes/class-screen-import.php:219
+msgid "Not imported"
+msgstr ""
+
+#: includes/class-screen-import.php:246
+#: includes/class-screen-import.php:261
+msgid "Back to the list"
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-screen-import.php:249
+#, php-format
+msgid "Import %d funnel"
+msgid_plural "Import these %d funnels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-library.php:106
+msgid "Pick a funnel to start from"
+msgstr ""
+
+#: includes/class-screen-library.php:107
+msgid "Every template is a whole funnel: its pages, the checkout with its order bump, the one-click offer and the thank-you page, made for your page builder."
+msgstr ""
+
+#: includes/class-screen-library.php:112
+#: includes/class-templates.php:71
+msgid "Start blank"
+msgstr ""
+
+#: includes/class-screen-library.php:118
+#: includes/class-screen-library.php:504
+msgid "Store"
+msgstr ""
+
+#: includes/class-screen-library.php:121
+#: includes/class-screen-library.php:493
+#: includes/class-screen-library.php:507
+msgid "(not active)"
+msgstr ""
+
+#: includes/class-screen-library.php:124
+msgid "Build the pages with"
+msgstr ""
+
+#: includes/class-screen-library.php:130
+msgid "Make an empty funnel"
+msgstr ""
+
+#: includes/class-screen-library.php:137
+msgid "Filters"
+msgstr ""
+
+#: includes/class-screen-library.php:141
+msgid "Search templates"
+msgstr ""
+
+#: includes/class-screen-library.php:142
+msgid "Search: course, box, webinar…"
+msgstr ""
+
+#: includes/class-screen-library.php:145
+msgid "Goal"
+msgstr ""
+
+#: includes/class-screen-library.php:146
+msgid "All funnels"
+msgstr ""
+
+#: includes/class-screen-library.php:157
+#: includes/class-screen-library.php:490
+#: includes/class-setup-steps.php:69
+#: includes/class-setup-steps.php:221
+msgid "Page builder"
+msgstr ""
+
+#: includes/class-screen-library.php:159
+#: includes/class-screen-list.php:182
+msgid "not active"
+msgstr ""
+
+#: includes/class-screen-library.php:162
+msgid "Free: 10 funnels for the block editor and Elementor. Aluleth Funnels Pro adds more funnels with each update, and makes every template for more page builders (Bricks, Divi, Breakdance and Oxygen today, more are coming)."
+msgstr ""
+
+#: includes/class-screen-library.php:175
+msgid "Plan"
+msgstr ""
+
+#: includes/class-screen-library.php:179
+msgid "All"
+msgstr ""
+
+#. translators: 1: goal, 2: number of steps, 3: builder, 4: Free or Pro.
+#: includes/class-screen-library.php:180
+#: includes/class-screen-library.php:373
+msgid "Free"
+msgstr ""
+
+#. translators: 1: goal, 2: number of steps, 3: builder, 4: Free or Pro.
+#: includes/class-screen-library.php:181
+#: includes/class-screen-library.php:373
+msgid "Pro"
+msgstr ""
+
+#. translators: 1: number of templates, 2: builder name.
+#: includes/class-screen-library.php:196
+#, php-format
+msgid "%1$s funnel for %2$s"
+msgid_plural "%1$s funnels for %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: builder name.
+#: includes/class-screen-library.php:203
+#, php-format
+msgid "%s is not active on this site: you can look at the templates, and use them once it is."
+msgstr ""
+
+#: includes/class-screen-library.php:214
+#: includes/class-screen-library.php:280
+#: includes/class-screen-library.php:626
+msgid "PRO"
+msgstr ""
+
+#: includes/class-screen-library.php:215
+msgid "More funnels, more builders"
+msgstr ""
+
+#: includes/class-screen-library.php:216
+msgid "Aluleth Funnels Pro adds more funnels (live cohorts, trials, subscriptions, events…), new ones with each update, and makes every template for Bricks, Divi, Breakdance and Oxygen too. More page builders are coming."
+msgstr ""
+
+#: includes/class-screen-library.php:217
+msgid "See Aluleth Funnels Pro"
+msgstr ""
+
+#: includes/class-screen-library.php:223
+msgid "No template matches these filters."
+msgstr ""
+
+#: includes/class-screen-library.php:223
+msgid "Show them all"
+msgstr ""
+
+#: includes/class-screen-library.php:245
+msgid "Comes with Aluleth Funnels Pro, a separate plugin."
+msgstr ""
+
+#: includes/class-screen-library.php:280
+#: includes/class-screen-library.php:626
+msgid "FREE"
+msgstr ""
+
+#: includes/class-screen-library.php:295
+msgid "Use this funnel"
+msgstr ""
+
+#: includes/class-screen-library.php:314
+#: includes/class-screen-library.php:367
+msgid "Back to the templates"
+msgstr ""
+
+#. translators: 1: goal, 2: number of steps, 3: builder, 4: Free or Pro.
+#: includes/class-screen-library.php:373
+#, php-format
+msgid "%1$s · %2$d steps · %3$s · %4$s"
+msgstr ""
+
+#: includes/class-screen-library.php:378
+msgid "Screen size"
+msgstr ""
+
+#: includes/class-screen-library.php:381
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-screen-library.php:382
+msgid "Tablet"
+msgstr ""
+
+#: includes/class-screen-library.php:405
+msgid "Previous"
+msgstr ""
+
+#: includes/class-screen-library.php:406
+msgid "Next template"
+msgstr ""
+
+#: includes/class-screen-library.php:410
+msgid "Pages of this funnel"
+msgstr ""
+
+#: includes/class-screen-library.php:438
+msgid "Page preview"
+msgstr ""
+
+#. translators: %s: page name.
+#: includes/class-screen-library.php:440
+#, php-format
+msgid "Preview: %s"
+msgstr ""
+
+#: includes/class-screen-library.php:450
+msgid "Make it yours before importing"
+msgstr ""
+
+#: includes/class-screen-library.php:452
+msgid "Colours"
+msgstr ""
+
+#: includes/class-screen-library.php:456
+msgid "Template colours"
+msgstr ""
+
+#: includes/class-screen-library.php:462
+msgid "My theme’s colours"
+msgstr ""
+
+#: includes/class-screen-library.php:475
+msgid "Fonts"
+msgstr ""
+
+#. translators: %s: font name.
+#: includes/class-screen-library.php:480
+#, php-format
+msgid "%s (template)"
+msgstr ""
+
+#: includes/class-screen-library.php:483
+msgid "My theme’s fonts"
+msgstr ""
+
+#: includes/class-screen-library.php:488
+msgid "The fonts come with the plugin and load from your site."
+msgstr ""
+
+#: includes/class-screen-library.php:496
+msgid "Update the preview"
+msgstr ""
+
+#: includes/class-screen-library.php:513
+msgid "What gets imported"
+msgstr ""
+
+#. translators: 1: number of pages, 2: builder name.
+#: includes/class-screen-library.php:517
+#, php-format
+msgid "%1$d %2$s page and the funnel on the canvas."
+msgid_plural "%1$d %2$s pages and the funnel on the canvas, with the order bump and offer texts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-screen-library.php:519
+msgid "Images are places you fill; texts in [brackets] are yours to write. You choose the products after."
+msgstr ""
+
+#. translators: %s: builder name.
+#: includes/class-screen-library.php:526
+#, php-format
+msgid "%s is not active on this site."
+msgstr ""
+
+#: includes/class-screen-library.php:532
+msgid "Import this funnel"
+msgstr ""
+
+#: includes/class-screen-library.php:592
+msgid "Choose a design for this page"
+msgstr ""
+
+#. translators: %s: kind of step.
+#: includes/class-screen-library.php:596
+#, php-format
+msgid "Pages of the templates made for a step like this one (%s). The design replaces what is on the page now."
+msgstr ""
+
+#. translators: %s: template name.
+#: includes/class-screen-library.php:632
+#, php-format
+msgid "From “%s”"
+msgstr ""
+
+#: includes/class-screen-library.php:643
+msgid "Colours and fonts"
+msgstr ""
+
+#: includes/class-screen-library.php:644
+msgid "Colours and fonts of this funnel"
+msgstr ""
+
+#: includes/class-screen-library.php:645
+msgid "Colours and fonts of the template"
+msgstr ""
+
+#: includes/class-screen-library.php:648
+msgid "Use this design"
+msgstr ""
+
+#: includes/class-screen-list.php:106
+msgid "Aluleth › Funnels"
+msgstr ""
+
+#: includes/class-screen-list.php:116
+#: includes/class-screen-settings.php:30
+#: includes/class-setup-steps.php:386
+msgid "Settings"
+msgstr ""
+
+#: includes/class-screen-list.php:118
+msgid "+ New funnel"
+msgstr ""
+
+#: includes/class-screen-list.php:123
+msgid "Your store, your page builder, then your first funnel: from a template, from AI, or brought from CartFlows, FunnelKit or WPFunnels. Every step can be skipped."
+msgstr ""
+
+#: includes/class-screen-list.php:128
+msgid "Revenue from funnels"
+msgstr ""
+
+#: includes/class-screen-list.php:129
+msgid "From order bumps and one-click offers"
+msgstr ""
+
+#: includes/class-screen-list.php:130
+#: includes/class-screen-list.php:239
+msgid "Orders"
+msgstr ""
+
+#: includes/class-screen-list.php:132
+msgid "New contacts from opt-ins"
+msgstr ""
+
+#: includes/class-screen-list.php:136
+msgid "Your funnels"
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-screen-list.php:141
+#, php-format
+msgid "Live · %d"
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-screen-list.php:155
+#, php-format
+msgid "Drafts · %d"
+msgstr ""
+
+#: includes/class-screen-list.php:161
+msgid "No draft."
+msgstr ""
+
+#: includes/class-screen-list.php:161
+msgid "No live funnel yet."
+msgstr ""
+
+#: includes/class-screen-list.php:162
+msgid "A funnel takes visitors from one page to the next: a sales or opt-in page, a checkout made for one offer, then a thank-you page. Every step shows how many people go on."
+msgstr ""
+
+#: includes/class-screen-list.php:163
+msgid "Make a funnel"
+msgstr ""
+
+#: includes/class-screen-list.php:177
+msgid "Stores"
+msgstr ""
+
+#: includes/class-screen-list.php:182
+msgid "active: checkout steps can sell with it"
+msgstr ""
+
+#: includes/class-screen-list.php:186
+msgid "Without a store, funnels can still collect leads (opt-in steps)."
+msgstr ""
+
+#: includes/class-screen-list.php:190
+msgid "Works with your other Aluleth plugins"
+msgstr ""
+
+#: includes/class-screen-list.php:191
+msgid "People who sign up or buy become contacts, with the funnel on their timeline. With Aluleth CRM you can start automations from it, and emails go through Aluleth SMTP when it is active."
+msgstr ""
+
+#: includes/class-screen-list.php:215
+msgid "No step yet"
+msgstr ""
+
+#: includes/class-screen-list.php:228
+msgid "Open"
+msgstr ""
+
+#: includes/class-screen-list.php:232
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-screen-list.php:238
+msgid "Bought"
+msgstr ""
+
+#: includes/class-screen-list.php:244
+msgid "Ready to go live."
+msgstr ""
+
+#: includes/class-screen-settings.php:24
+msgid "Only administrators can change the Funnels settings."
+msgstr ""
+
+#: includes/class-screen-settings.php:31
+msgid "Funnels settings"
+msgstr ""
+
+#: includes/class-screen-settings.php:34
+msgid "Open the setup assistant"
+msgstr ""
+
+#: includes/class-screen-settings.php:40
+msgid "Funnel pages start with"
+msgstr ""
+
+#: includes/class-screen-settings.php:42
+msgid "Changing it changes the address of every funnel page: links in ads and emails stop working."
+msgstr ""
+
+#: includes/class-screen-settings.php:45
+msgid "Carts that are not in a funnel can use a funnel checkout too (with its order bump and its thank-you page). Choose a checkout step without products, for example from the “Your store checkout” starter. Set it back to the normal checkout at any time."
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-screen-settings.php:58
+#, php-format
+msgid "%s checkout"
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-screen-settings.php:63
+#, php-format
+msgid "Normal %s checkout"
+msgstr ""
+
+#: includes/class-screen-settings.php:69
+msgid "Its funnel is off: the normal checkout is used until you turn it on."
+msgstr ""
+
+#: includes/class-screen-settings.php:73
+msgid "Payment check: one-click offers"
+msgstr ""
+
+#: includes/class-screen-settings.php:74
+msgid "A one-click offer is charged to the payment the buyer has just made, without asking for it again. Only some payment methods allow it; buyers who paid another way skip the offer page (counted as “skipped”)."
+msgstr ""
+
+#: includes/class-screen-settings.php:81
+#: includes/class-setup-steps.php:176
+msgid "One click"
+msgstr ""
+
+#: includes/class-screen-settings.php:82
+#: assets/blocks.js:191
+msgid "Details"
+msgstr ""
+
+#: includes/class-screen-settings.php:88
+msgid "Yes"
+msgstr ""
+
+#: includes/class-screen-settings.php:88
+msgid "No"
+msgstr ""
+
+#: includes/class-screen-settings.php:98
+msgid "Don’t count visits of people who can edit pages (you and your team)"
+msgstr ""
+
+#: includes/class-screen-settings.php:100
+msgid "What is counted"
+msgstr ""
+
+#: includes/class-screen-settings.php:101
+msgid "A visit counts once per browser session and step, with a session cookie that holds only the numbers of the steps seen (no identifier, deleted when the browser closes). Bots and link previews are not counted. Funnel pages are never cached, so every visitor gets their own checkout."
+msgstr ""
+
+#: includes/class-screen-settings.php:116
+msgid "Load it on funnel pages"
+msgstr ""
+
+#: includes/class-screen-settings.php:117
+msgid "Already on my site (send the funnel events only)"
+msgstr ""
+
+#: includes/class-screen-settings.php:127
+msgid "Tracking: ad pixels"
+msgstr ""
+
+#: includes/class-screen-settings.php:128
+msgid "Meta, Google and TikTok learn which ads bring buyers. Their pixels load on funnel pages only, after the visitor allows it, and get the funnel’s events: page seen, sign-up, checkout, order bump added, purchase. A funnel can use other pixels, or none, in its own settings on the canvas."
+msgstr ""
+
+#: includes/class-screen-settings.php:131
+msgid "Meta (Facebook, Instagram)"
+msgstr ""
+
+#: includes/class-screen-settings.php:133
+#: includes/class-screen-settings.php:156
+msgid "Base code"
+msgstr ""
+
+#: includes/class-screen-settings.php:146
+msgid "Google Ads conversion ID and label of the purchase"
+msgstr ""
+
+#: includes/class-screen-settings.php:147
+msgid "Google tag"
+msgstr ""
+
+#: includes/class-screen-settings.php:164
+msgid "Aluleth Funnels Pro also sends the purchases from your server, so ad blockers and closed tabs no longer hide them."
+msgstr ""
+
+#: includes/class-screen-settings.php:166
+msgid "Consent"
+msgstr ""
+
+#. translators: %s: cookie banner.
+#: includes/class-screen-settings.php:171
+#, php-format
+msgid "Cookie banner found: %s. The pixels wait for the visitor’s choice: Meta, TikTok and Google Ads need “marketing”, Google Analytics “statistics”."
+msgstr ""
+
+#: includes/class-screen-settings.php:175
+msgid "No cookie banner found (one that uses the WP Consent API, such as Complianz, CookieYes, Cookiebot or iubenda). Without one, the pixels stay off."
+msgstr ""
+
+#: includes/class-screen-settings.php:179
+msgid "No visitor of my site needs to give consent: turn the pixels on without a cookie banner"
+msgstr ""
+
+#: includes/class-screen-settings.php:180
+msgid "Only when a banner is not needed where your visitors live (in Europe it is). With a banner, its choice always wins."
+msgstr ""
+
+#: includes/class-screen-settings.php:184
+msgid "Never track you and your logged-in team (your test orders never reach your ad accounts)"
+msgstr ""
+
+#: includes/class-screen-settings.php:186
+msgid "Google Consent Mode is set for you when the plugin loads the Google tag: everything denied until the visitor chooses. Purchases are sent once the order is paid, with the order number as their id, so each platform counts them once."
+msgstr ""
+
+#: includes/class-setup-steps.php:54
+msgid "Set up Aluleth Funnels"
+msgstr ""
+
+#: includes/class-setup-steps.php:62
+msgid "Your store"
+msgstr ""
+
+#: includes/class-setup-steps.php:63
+msgid "WooCommerce or FluentCart, payments"
+msgstr ""
+
+#: includes/class-setup-steps.php:70
+msgid "used for new pages"
+msgstr ""
+
+#: includes/class-setup-steps.php:76
+msgid "Your first funnel"
+msgstr ""
+
+#: includes/class-setup-steps.php:77
+msgid "import, template, AI or blank"
+msgstr ""
+
+#: includes/class-setup-steps.php:83
+msgid "Finishing touches"
+msgstr ""
+
+#: includes/class-setup-steps.php:84
+msgid "store checkout, emails, tracking"
+msgstr ""
+
+#: includes/class-setup-steps.php:154
+msgid "Funnels sell through your store: its products, taxes, shipping and payment methods."
+msgstr ""
+
+#: includes/class-setup-steps.php:156
+msgid "Found"
+msgstr ""
+
+#: includes/class-setup-steps.php:156
+msgid "Not installed"
+msgstr ""
+
+#: includes/class-setup-steps.php:160
+msgid "Install and set up WooCommerce or FluentCart first (Plugins › Add New), then come back: this assistant keeps your place."
+msgstr ""
+
+#: includes/class-setup-steps.php:164
+msgid "New funnels sell through"
+msgstr ""
+
+#: includes/class-setup-steps.php:173
+msgid "One-click offers after the payment"
+msgstr ""
+
+#: includes/class-setup-steps.php:176
+msgid "Skips the offer"
+msgstr ""
+
+#: includes/class-setup-steps.php:210
+msgid "not set"
+msgstr ""
+
+#: includes/class-setup-steps.php:221
+msgid "New funnel pages and templates are made with it. You can change it for each funnel."
+msgstr ""
+
+#: includes/class-setup-steps.php:228
+msgid "Built into WordPress"
+msgstr ""
+
+#: includes/class-setup-steps.php:228
+msgid "Found on this site"
+msgstr ""
+
+#: includes/class-setup-steps.php:243
+msgid "Choose one of the page builders shown."
+msgstr ""
+
+#. translators: %s: plugin names, e.g. "CartFlows and WPFunnels".
+#: includes/class-setup-steps.php:280
+#, php-format
+msgid "Bring my funnels from %s"
+msgstr ""
+
+#. translators: %s: plugin names, e.g. "CartFlows and WPFunnels".
+#: includes/class-setup-steps.php:280
+msgid "Bring my funnels from another plugin"
+msgstr ""
+
+#. translators: %d: number of funnels.
+#: includes/class-setup-steps.php:283
+#, php-format
+msgid "%d funnel found on this site · pages kept in their builder"
+msgid_plural "%d funnels found on this site · pages kept in their builder"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-setup-steps.php:285
+msgid "No CartFlows, FunnelKit or WPFunnels funnel found on this site"
+msgstr ""
+
+#: includes/class-setup-steps.php:290
+msgid "Start from a template"
+msgstr ""
+
+#: includes/class-setup-steps.php:291
+msgid "Whole funnels: pages, checkout with its order bump, one-click offer, thank-you page"
+msgstr ""
+
+#: includes/class-setup-steps.php:296
+msgid "Describe it, AI drafts it"
+msgstr ""
+
+#: includes/class-setup-steps.php:297
+msgid "WooCommerce stores: the funnel sells your WooCommerce products. Uses the AI provider connected in Settings › Connectors"
+msgstr ""
+
+#: includes/class-setup-steps.php:297
+msgid "Needs WooCommerce: AI funnels sell WooCommerce products. For FluentCart or a funnel without a store, start from a template"
+msgstr ""
+
+#: includes/class-setup-steps.php:302
+msgid "Blank funnel"
+msgstr ""
+
+#: includes/class-setup-steps.php:303
+msgid "A checkout and a thank-you page to start"
+msgstr ""
+
+#: includes/class-setup-steps.php:319
+msgid "How do you want to start?"
+msgstr ""
+
+#: includes/class-setup-steps.php:323
+msgid "Nothing is made yet: the last step takes you there."
+msgstr ""
+
+#: includes/class-setup-steps.php:337
+msgid "Choose one of the ways to start."
+msgstr ""
+
+#: includes/class-setup-steps.php:351
+msgid "Import"
+msgstr ""
+
+#: includes/class-setup-steps.php:352
+msgid "A template"
+msgstr ""
+
+#: includes/class-setup-steps.php:354
+msgid "Blank"
+msgstr ""
+
+#: includes/class-setup-steps.php:356
+msgid "not chosen"
+msgstr ""
+
+#: includes/class-setup-steps.php:370
+msgid "Use a funnel checkout (with its order bump) for the whole shop. Off until you choose it."
+msgstr ""
+
+#: includes/class-setup-steps.php:374
+msgid "Emails"
+msgstr ""
+
+#: includes/class-setup-steps.php:375
+msgid "Funnel emails go out through Aluleth SMTP."
+msgstr ""
+
+#: includes/class-setup-steps.php:375
+msgid "Funnel emails use WordPress mail. Aluleth SMTP (free) sends them through a real email service."
+msgstr ""
+
+#: includes/class-setup-steps.php:380
+msgid "Meta, Google and TikTok pixels, with your consent tool. Off until you add them."
+msgstr ""
+
+#: includes/class-setup-steps.php:391
+msgid "“Finish” opens the import of your funnels."
+msgstr ""
+
+#: includes/class-setup-steps.php:392
+msgid "“Finish” opens the template library."
+msgstr ""
+
+#: includes/class-setup-steps.php:393
+msgid "“Finish” opens the AI funnel maker."
+msgstr ""
+
+#: includes/class-setup-steps.php:394
+msgid "“Finish” makes a funnel with a checkout and a thank-you page, switched off."
+msgstr ""
+
+#: includes/class-setup-steps.php:396
+msgid "“Finish” takes you to your funnels."
+msgstr ""
+
+#: includes/class-setup-steps.php:429
+msgid "My first funnel"
+msgstr ""
+
+#: includes/class-store-fluent.php:291
+msgid "Tax"
+msgstr ""
+
+#: includes/class-store-fluent.php:609
+#: includes/class-store-woo.php:485
+msgid "Your cart is empty."
+msgstr ""
+
+#: includes/class-store-woo.php:485
+msgid "Back to the shop"
+msgstr ""
+
+#: includes/class-templates.php:28
+msgid "Sell a product or a course"
+msgstr ""
+
+#: includes/class-templates.php:29
+msgid "Sales page, checkout, thank-you page."
+msgstr ""
+
+#: includes/class-templates.php:37
+msgid "Get leads"
+msgstr ""
+
+#: includes/class-templates.php:38
+msgid "Opt-in page for a free guide, then the page with the guide."
+msgstr ""
+
+#: includes/class-templates.php:40
+#: includes/class-templates.php:48
+msgid "Get the free guide"
+msgstr ""
+
+#: includes/class-templates.php:41
+msgid "Your guide"
+msgstr ""
+
+#: includes/class-templates.php:45
+msgid "Leads and a small first offer"
+msgstr ""
+
+#: includes/class-templates.php:46
+msgid "Opt-in, a low-price offer, checkout, thank-you page."
+msgstr ""
+
+#: includes/class-templates.php:49
+msgid "Your guide and a small offer"
+msgstr ""
+
+#: includes/class-templates.php:55
+msgid "A checkout for one product"
+msgstr ""
+
+#: includes/class-templates.php:56
+msgid "A checkout page to link from anywhere, then thank you."
+msgstr ""
+
+#: includes/class-templates.php:63
+msgid "Your store checkout"
+msgstr ""
+
+#: includes/class-templates.php:64
+msgid "A checkout for the shop cart (with an order bump), then thank you. Choose it in Settings."
+msgstr ""
+
+#: includes/class-templates.php:72
+msgid "No step yet: add them on the canvas."
+msgstr ""
+
+#: includes/class-templates.php:110
+msgid "Get [your free guide]"
+msgstr ""
+
+#: includes/class-templates.php:111
+msgid "[One sentence on what the guide helps with, and for whom.]"
+msgstr ""
+
+#: includes/class-templates.php:112
+msgid "[What they learn first]"
+msgstr ""
+
+#: includes/class-templates.php:112
+msgid "[A quick win they can try today]"
+msgstr ""
+
+#: includes/class-templates.php:112
+msgid "[The mistake most people make]"
+msgstr ""
+
+#: includes/class-templates.php:114
+msgid "No spam. One click to unsubscribe."
+msgstr ""
+
+#: includes/class-templates.php:118
+msgid "Complete your order"
+msgstr ""
+
+#: includes/class-templates.php:119
+msgid "[Remind them what they get, in one sentence.]"
+msgstr ""
+
+#: includes/class-templates.php:121
+msgid "Secure payment. [Your refund promise, e.g. 30 days.]"
+msgstr ""
+
+#: includes/class-templates.php:125
+msgid "Wait – one more thing for your order"
+msgstr ""
+
+#: includes/class-templates.php:126
+msgid "[What this adds to what they just bought, in one sentence.]"
+msgstr ""
+
+#: includes/class-templates.php:127
+msgid "[What they get]"
+msgstr ""
+
+#: includes/class-templates.php:127
+msgid "[Why it helps right now]"
+msgstr ""
+
+#: includes/class-templates.php:127
+msgid "[Why the price is lower only here]"
+msgstr ""
+
+#: includes/class-templates.php:132
+msgid "Thank you!"
+msgstr ""
+
+#: includes/class-templates.php:135
+msgid "[Where to find what they bought]"
+msgstr ""
+
+#: includes/class-templates.php:135
+msgid "[When it ships or starts]"
+msgstr ""
+
+#: includes/class-templates.php:135
+msgid "[How to reach you with a question]"
+msgstr ""
+
+#: includes/class-templates.php:140
+msgid "[Your offer in one clear sentence]"
+msgstr ""
+
+#: includes/class-templates.php:141
+msgid "[Who it is for and what changes for them.]"
+msgstr ""
+
+#: includes/class-templates.php:142
+msgid "[First benefit]"
+msgstr ""
+
+#: includes/class-templates.php:142
+msgid "[Second benefit]"
+msgstr ""
+
+#: includes/class-templates.php:142
+msgid "[Third benefit]"
+msgstr ""
+
+#: includes/class-templates.php:144
+msgid "Questions"
+msgstr ""
+
+#: includes/class-templates.php:145
+msgid "[A question people ask]"
+msgstr ""
+
+#: includes/class-templates.php:145
+msgid "[Your answer.]"
+msgstr ""
+
+#: includes/class-tracking.php:203
+msgid "a cookie banner using the WP Consent API"
+msgstr ""
+
+#: includes/class-tracking.php:206
+msgid "the Aluleth cookie banner"
+msgstr ""
+
+#: includes/class-types.php:112
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/class-types.php:151
+msgid "Funnel steps"
+msgstr ""
+
+#: includes/class-types.php:152
+msgid "Funnel step"
+msgstr ""
+
+#: includes/class-types.php:153
+msgid "Edit the funnel step"
+msgstr ""
+
+#. translators: 1: tax name (VAT, Tax), 2: tax amount.
+#: includes/class-upsell.php:575
+#, php-format
+msgid "%1$s included: %2$s."
+msgstr ""
+
+#. translators: 1: amount charged, 2: tax name (VAT, Tax), 3: tax amount.
+#: includes/class-upsell.php:578
+#, php-format
+msgid "Total charged: %1$s (%2$s: %3$s)."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-upsell.php:610
+#, php-format
+msgid "Choose the product offered in “%s” first."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-upsell.php:615
+#, php-format
+msgid "The price of the offer in “%s” is 0: choose a price above 0."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-upsell.php:619
+#, php-format
+msgid "Join “%s” to the page buyers see after the offer (usually the thank-you page)."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-upsell.php:625
+#, php-format
+msgid "“%s” must come right after a checkout, or after offers or conditions that come after one: the offer is charged to the payment just made."
+msgstr ""
+
+#. translators: %s: store name.
+#: includes/class-upsell.php:636
+#, php-format
+msgid "None of your %s payment methods can charge a one-click offer yet (see Funnels › Settings). Remove the offer step to go live."
+msgstr ""
+
+#: includes/class-woo-checkout.php:729
+msgid "Offer"
+msgstr ""
+
+#: includes/class-woo-checkout.php:730
+msgid "Added at checkout"
+msgstr ""
+
+#: includes/class-woo-upsell.php:475
+msgid "The one-click offer was not paid:"
+msgstr ""
+
+#: includes/class-woo-upsell.php:543
+msgid "No tax: the order before it was tax exempt."
+msgstr ""
+
+#. translators: %s: PayPal status.
+#: includes/class-woo-upsell.php:978
+#: includes/class-woo-upsell.php:983
+#, php-format
+msgid "PayPal did not take the payment (status: %s)."
+msgstr ""
+
+#: includes/class-woo-upsell.php:1016
+msgid "Install and connect WooCommerce PayPal Payments to charge offers with PayPal."
+msgstr ""
+
+#: includes/class-woo-upsell.php:1022
+msgid "Connect your PayPal account and turn PayPal on in WooCommerce › Settings › Payments."
+msgstr ""
+
+#: includes/class-woo-upsell.php:1028
+msgid "Your PayPal account can not keep buyers’ PayPal accounts yet (ask PayPal to turn on vaulting, also called reference transactions)."
+msgstr ""
+
+#: includes/class-woo-upsell.php:1034
+msgid "Yes, for buyers who pay with their PayPal account button (PayPal asks them to keep it for this shop). Card buyers are never asked to make a PayPal account; they skip the offer."
+msgstr ""
+
+#: includes/class-woo-upsell.php:1043
+msgid "Bank transfer, cash on delivery and others"
+msgstr ""
+
+#: assets/blocks.js:41
+msgid "Funnel: next step button"
+msgstr ""
+
+#: assets/blocks.js:42
+msgid "A button to the next step of the funnel."
+msgstr ""
+
+#: assets/blocks.js:49
+msgid "Button"
+msgstr ""
+
+#: assets/blocks.js:50
+#: assets/blocks.js:104
+msgid "Button text"
+msgstr ""
+
+#: assets/blocks.js:51
+#: assets/blocks.js:74
+msgid "Small text under the button"
+msgstr ""
+
+#: assets/blocks.js:51
+#: assets/blocks.js:74
+msgid "e.g. 30-day refund"
+msgstr ""
+
+#: assets/blocks.js:63
+msgid "Funnel: one-click offer buttons"
+msgstr ""
+
+#: assets/blocks.js:64
+msgid "Price, \"yes\" (charged at once to the payment just made) and \"no thanks\". For a one-click upsell step."
+msgstr ""
+
+#: assets/blocks.js:71
+msgid "Buttons"
+msgstr ""
+
+#: assets/blocks.js:72
+msgid "\"Yes\" button text"
+msgstr ""
+
+#: assets/blocks.js:73
+msgid "\"No\" link text"
+msgstr ""
+
+#: assets/blocks.js:86
+msgid "Funnel: opt-in form"
+msgstr ""
+
+#: assets/blocks.js:87
+msgid "Name and email; the visitor becomes a contact and goes to the next step."
+msgstr ""
+
+#: assets/blocks.js:103
+msgid "Form"
+msgstr ""
+
+#: assets/blocks.js:105
+msgid "Ask for the first name"
+msgstr ""
+
+#: assets/blocks.js:108
+msgid "Ask for consent to marketing emails"
+msgstr ""
+
+#: assets/blocks.js:111
+msgid "Consent text"
+msgstr ""
+
+#: assets/blocks.js:114
+msgid "Tag the contact"
+msgstr ""
+
+#: assets/blocks.js:114
+msgid "Optional, e.g. Brew guide"
+msgstr ""
+
+#: assets/blocks.js:115
+msgid "Question"
+msgstr ""
+
+#: assets/blocks.js:116
+msgid "Question (optional)"
+msgstr ""
+
+#: assets/blocks.js:116
+msgid "e.g. Do you own an espresso machine?"
+msgstr ""
+
+#: assets/blocks.js:117
+msgid "Answers, one per line"
+msgstr ""
+
+#: assets/blocks.js:117
+msgid "From 2 to 6 answers. A condition step can send people one way or another by their answer."
+msgstr ""
+
+#: assets/blocks.js:131
+msgid "Funnel: checkout"
+msgstr ""
+
+#: assets/blocks.js:132
+msgid "The store checkout with the products of this step."
+msgstr ""
+
+#: assets/blocks.js:147
+msgid "Funnel: order details"
+msgstr ""
+
+#: assets/blocks.js:148
+msgid "What the buyer ordered, for the thank-you page."
+msgstr ""
+
+#: assets/blocks.js:155
+msgid "Order details"
+msgstr ""
+
+#: assets/blocks.js:156
+msgid "Heading"
+msgstr ""
+
+#: assets/blocks.js:167
+msgid "Funnel: add to calendar"
+msgstr ""
+
+#: assets/blocks.js:168
+msgid "For a webinar or a call: Google Calendar and a calendar file."
+msgstr ""
+
+#: assets/blocks.js:182
+msgid "Event"
+msgstr ""
+
+#: assets/blocks.js:183
+msgid "Title"
+msgstr ""
+
+#: assets/blocks.js:184
+msgid "Starts (your site time)"
+msgstr ""
+
+#: assets/blocks.js:187
+msgid "Length in minutes"
+msgstr ""
+
+#: assets/blocks.js:190
+msgid "Place or link"
+msgstr ""

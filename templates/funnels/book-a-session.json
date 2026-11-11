@@ -1,0 +1,145 @@
+{
+ "id": "book-a-session",
+ "order": 7,
+ "name": "Book a session",
+ "goal": "coaching",
+ "look": "minimal",
+ "tier": "free",
+ "text": "Minimal page for a paid call or session: who you help, how it works, two options, then checkout.",
+ "palette": "ink",
+ "fonts": {
+  "head": "manrope",
+  "body": "manrope"
+ },
+ "style": {
+  "radius": 10,
+  "button": 8,
+  "weight": 800,
+  "tracking": -0.03
+ },
+ "steps": [
+  {
+   "type": "sales",
+   "title": "Session page",
+   "sections": [
+    {
+     "kind": "hero",
+     "variant": "split",
+     "tone": "plain",
+     "badge": "[Your name] · [what you do]",
+     "title": "[Get unstuck in one call.]",
+     "text": "[Who you help, and the one problem you solve best.]",
+     "cta": "Book a session",
+     "media": "[Your photo]"
+    },
+    {
+     "kind": "steps",
+     "tone": "soft",
+     "title": "How it works",
+     "items": [
+      [
+       "Book and pay",
+       "[Choose the option that suits you.]"
+      ],
+      [
+       "Pick your time",
+       "[You get a link to choose your time.]"
+      ],
+      [
+       "We talk",
+       "[What happens in the session.]"
+      ]
+     ]
+    },
+    {
+     "kind": "offer",
+     "title": "Two ways to work with me",
+     "best": 1,
+     "items": [
+      [
+       "[60-minute call]",
+       "[your price]",
+       "[One focused call on your question.]",
+       "Book the call"
+      ],
+      [
+       "[Call + written plan]",
+       "[your price]",
+       "[The call, then a written plan within [3] days.]",
+       "Book with a plan"
+      ]
+     ]
+    },
+    {
+     "kind": "about",
+     "title": "About me",
+     "text": "[Your story in three sentences.]",
+     "points": [
+      "[A proof of experience]",
+      "[Another one]"
+     ]
+    },
+    {
+     "kind": "faq",
+     "title": "Questions",
+     "items": [
+      [
+       "[Where do we meet?]",
+       "[Your answer.]"
+      ],
+      [
+       "[Can I reschedule?]",
+       "[Your answer.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "checkout",
+   "title": "Checkout",
+   "bump": {
+    "headline": "Add a follow-up call for {price}",
+    "text": "[Why a second call helps.]"
+   },
+   "sections": [
+    {
+     "kind": "checkout",
+     "title": "Book your session",
+     "text": "[After paying, you choose your time.]",
+     "note": "Secure payment"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "thankyou",
+   "title": "Thank you",
+   "sections": [
+    {
+     "kind": "order",
+     "title": "Thank you – let us pick a time",
+     "text": "[How they choose their time: link, email or calendar.]",
+     "items": [
+      [
+       "Choose your time",
+       "[Link or instructions.]"
+      ],
+      [
+       "Prepare",
+       "[What to bring to the session.]"
+      ]
+     ]
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}

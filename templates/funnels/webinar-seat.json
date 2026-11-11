@@ -1,0 +1,98 @@
+{
+ "id": "webinar-seat",
+ "order": 4,
+ "name": "Webinar seat",
+ "goal": "webinar",
+ "look": "dark",
+ "tier": "free",
+ "text": "Dark registration page for a live session, then a confirmation page with \"add to my calendar\".",
+ "palette": "night",
+ "fonts": {
+  "head": "manrope",
+  "body": "manrope"
+ },
+ "style": {
+  "radius": 14,
+  "button": 999,
+  "weight": 800,
+  "tracking": -0.02
+ },
+ "steps": [
+  {
+   "type": "optin",
+   "title": "Register",
+   "sections": [
+    {
+     "kind": "bar",
+     "brand": "[YOUR BRAND]",
+     "note": "Live · [the date] at [the time]"
+    },
+    {
+     "kind": "optin",
+     "variant": "split",
+     "tone": "plain",
+     "badge": "Free live session",
+     "title": "[Master the skill] in [60 minutes]",
+     "text": "[A sentence on what they will learn live, and who teaches it.]",
+     "points": [
+      "[What you show in the first part]",
+      "[The method you teach]",
+      "[Live questions at the end]"
+     ],
+     "button": "Save my seat",
+     "note": "Free. The replay is sent to everyone who registers."
+    },
+    {
+     "kind": "steps",
+     "tone": "soft",
+     "title": "What we will cover",
+     "items": [
+      [
+       "[First part]",
+       "[One sentence.]"
+      ],
+      [
+       "[Second part]",
+       "[One sentence.]"
+      ],
+      [
+       "[Questions and answers]",
+       "[One sentence.]"
+      ]
+     ]
+    },
+    {
+     "kind": "about",
+     "title": "Your host: [your name]",
+     "media": "[Photo of the host]",
+     "text": "[Two sentences about the host.]"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  },
+  {
+   "type": "sales",
+   "title": "You are registered",
+   "sections": [
+    {
+     "kind": "confirm",
+     "badge": "Seat saved",
+     "title": "See you on [the date]",
+     "text": "[The link to join is in your email. Add the session to your calendar now.]",
+     "calendar": true,
+     "items": [
+      "[Add the session to your calendar]",
+      "[Check the email from [your brand]]",
+      "[Come with one question]"
+     ],
+     "next": "Before the session"
+    },
+    {
+     "kind": "footer"
+    }
+   ]
+  }
+ ]
+}
