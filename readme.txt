@@ -2,9 +2,9 @@
 Contributors: aluleth
 Tags: sales funnel, funnel builder, order bump, checkout, woocommerce
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.13.8
+Stable tag: 0.13.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -65,7 +65,8 @@ Aluleth Funnels takes your visitors from one page to the next: a sales or opt-in
 * FluentCart with PayPal: when the buyer pays with their PayPal account, PayPal asks them to keep it for your shop (FluentCart's own PayPal support), and the offer is charged to it through FluentCart. Card buyers are never asked to make a PayPal account. The offer is a separate order, linked to the first one and refunded on its own.
 * Buyers who paid in a way that can not be charged again (card, cash on delivery, Paddle…) never see a dead end: they skip the offer page, and the canvas counts them as skipped. Funnels › Settings shows which of your payment methods work.
 * WooCommerce with WooCommerce PayPal Payments: the same, through PayPal Payments' own connection to PayPal (your PayPal account must allow keeping buyers' accounts, also called vaulting or reference transactions; the payment check tells you). The offer is a separate WooCommerce order, refunded on its own.
-* Stripe and WooPayments come in a next version.
+* Aluleth Commerce with Stripe (Aluleth Commerce 0.3.20 or newer): when an offer follows the checkout, Stripe keeps the buyer's card (or Apple Pay, Google Pay…) for that one order, and the checkout says so. The offer is a separate Aluleth Commerce order charged to it with no payment page, and Stripe forgets the card when no offer can follow (a few hours later at the latest). Payments the bank wants the buyer to confirm (3-D Secure) are not charged: the buyer goes on as for a refused card. A download offered to a consumer has its "give up my right of withdrawal" box on the offer page. Delivery is worked out by the store and shown in the total; the amount is checked again at the click.
+* Stripe in WooCommerce and FluentCart, and WooPayments, come in a next version.
 * Prices and tax: the offer is priced and taxed like the product in the buyer's cart, at the address of the order just paid. A buyer who was tax exempt for that order (for example with a VAT number, in WooCommerce) is tax exempt for the offer too. The offer page shows what is charged, tax included. No shipping is added: a physical product offered after payment ships with the first order.
 
 **Opt-ins**
@@ -160,6 +161,13 @@ Aluleth Funnels sends nothing to us. When you set ad pixels (Funnels › Setting
 The templates use these fonts, under the SIL Open Font License 1.1 (see assets/fonts/LICENSE.txt): Manrope, Instrument Sans, Jost, DM Sans, Ysabeau Office, Outfit and Bricolage Grotesque.
 
 == Changelog ==
+
+= 0.13.10 =
+* One-click offers with Aluleth Commerce and Stripe (needs Aluleth Commerce 0.3.20): the card is kept for the order, the offer is a second order charged to it, with the same safety as the other stores (one answer per order and offer, tied to the buyer's browser, a later check when Stripe does not answer, never charged twice). The offer page shows the total with delivery, the withdrawal box of a download and the store's terms. Offer carts do not count as carts left behind.
+* Offer pages: a store can ask for something before a "yes" is charged (filter `aluleth_funnels_offer_fields` and a store's `offer_confirm()`); "No thanks" never waits for a box to be ticked.
+
+= 0.13.9 =
+* Other page builders can be chosen for a funnel: a builder plugin adds itself to the list (filter `aluleth_funnels_builders`) and gives new steps their starter content (action `aluleth_funnels_step_added`). Aluleth Builder uses them.
 
 = 0.13.8 =
 * Aluleth Commerce as a store: checkout steps drawn from the step's own cart (options and order bumps priced by the store), a "Your store checkout" step that replaces the Aluleth Commerce checkout page, paid and refunded orders counted in the funnel numbers, and a thank-you step that shows the bank details of bank transfer orders. One-click offers after payment are not available with Aluleth Commerce yet (they need saved payment methods).

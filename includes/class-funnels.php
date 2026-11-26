@@ -227,6 +227,20 @@ final class Funnels {
 		if ( did_action( 'elementor/loaded' ) || defined( 'ELEMENTOR_VERSION' ) ) {
 			$out['elementor'] = __( 'Elementor', 'aluleth-funnels' );
 		}
+		/**
+		 * Builders a funnel can be made with. A page builder adds its key here when it
+		 * also makes template pages (filter aluleth_funnels_template_builders) and fills
+		 * new steps (action aluleth_funnels_step_added).
+		 *
+		 * @param array<string, string> $out Key => label.
+		 */
+		$more = (array) apply_filters( 'aluleth_funnels_builders', array() );
+		foreach ( $more as $key => $label ) {
+			$key = sanitize_key( (string) $key );
+			if ( '' !== $key && ! isset( $out[ $key ] ) && is_scalar( $label ) ) {
+				$out[ $key ] = (string) $label;
+			}
+		}
 		return $out;
 	}
 
@@ -578,6 +592,16 @@ final class Funnels {
 		if ( 'elementor' === $funnel['builder'] && null === $content && self::has_page( self::step( (int) $id ) ) ) {
 			Templates::to_elementor( (int) $id, $type );
 		}
+		/**
+		 * Fires when a step was added to a funnel, before it is placed on the canvas
+		 * (the funnel's page builder can give it its starter content).
+		 *
+		 * @param int    $id      Step id.
+		 * @param string $type    Step type.
+		 * @param array  $funnel  Funnel (with its 'builder').
+		 * @param bool   $starter Whether the page got the starter content of its type.
+		 */
+		do_action( 'aluleth_funnels_step_added', (int) $id, (string) $type, $funnel, null === $content && self::has_page( self::step( (int) $id ) ) );
 
 		$order = self::path( $funnel );
 		if ( ! $after && $order ) {

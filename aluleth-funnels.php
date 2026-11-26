@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Aluleth Funnels
  * Description:       Sales funnels for WooCommerce and FluentCart on a visual canvas, with ready-made funnels: sales and opt-in pages, a checkout per funnel, order bumps, one-click upsells, thank-you pages, and the numbers of every step.
- * Version:           0.13.8
+ * Version:           0.13.10
  * Requires at least: 7.0
  * Requires PHP:      7.4
  * Author:            Aluleth
@@ -23,7 +23,7 @@ if ( defined( 'ALULETH_FUNNELS_VERSION' ) ) {
 	return;
 }
 
-define( 'ALULETH_FUNNELS_VERSION', '0.13.8' );
+define( 'ALULETH_FUNNELS_VERSION', '0.13.10' );
 define( 'ALULETH_FUNNELS_FILE', __FILE__ );
 define( 'ALULETH_FUNNELS_DIR', __DIR__ );
 define( 'ALULETH_FUNNELS_CORE_MIN', '0.18.2' );

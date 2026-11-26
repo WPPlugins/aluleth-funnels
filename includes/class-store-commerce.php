@@ -68,6 +68,7 @@ final class Store_Commerce {
 		add_filter( 'alc_checkout_return_url', array( __CLASS__, 'return_url' ), 20, 2 );
 		add_action( 'template_redirect', array( __CLASS__, 'to_store_step' ), 5 );
 		Commerce_Checkout::hooks();
+		Commerce_Upsell::hooks();
 	}
 
 	/**
@@ -765,30 +766,100 @@ final class Store_Commerce {
 	}
 
 	/**
-	 * Payment methods and one-click offers (none of the store's methods can charge an offer
-	 * in one click yet: offers are skipped).
+	 * Order an offer page answers.
+	 *
+	 * @param array $step Offer step.
+	 * @param array $src  Reference (query or posted).
+	 * @return array|null
+	 */
+	public static function offer_parent( array $step, array $src ) {
+		return Commerce_Upsell::supported() ? Commerce_Upsell::parent( $step, $src ) : null;
+	}
+
+	/**
+	 * Answer already given to an offer.
+	 *
+	 * @param array $paid Order.
+	 * @param int   $step Step id.
+	 * @return string
+	 */
+	public static function offer_answer( array $paid, $step ) {
+		return Commerce_Upsell::answer( $paid, $step );
+	}
+
+	/**
+	 * Records an answer.
+	 *
+	 * @param array  $paid   Order.
+	 * @param int    $step   Step id.
+	 * @param string $answer Answer.
+	 * @param string $detail Detail.
+	 * @return void
+	 */
+	public static function offer_mark( array $paid, $step, $answer, $detail = '' ) {
+		Commerce_Upsell::mark( $paid, $step, $answer, $detail );
+	}
+
+	/**
+	 * Whether the offer can be charged in one click.
+	 *
+	 * @param array $paid Order.
+	 * @param array $step Step.
+	 * @return true|\WP_Error
+	 */
+	public static function offer_ready( array $paid, array $step ) {
+		return Commerce_Upsell::ready( $paid, $step );
+	}
+
+	/**
+	 * What the buyer pays for the offer.
+	 *
+	 * @param array $paid Order.
+	 * @param array $step Step.
+	 * @return array|null
+	 */
+	public static function offer_prices( array $paid, array $step ) {
+		return Commerce_Upsell::prices( $paid, $step );
+	}
+
+	/**
+	 * Last check before a "yes" is charged (alfn_back: back to the offer page).
+	 *
+	 * @param array $paid Order.
+	 * @param array $step Step.
+	 * @return true|\WP_Error
+	 */
+	public static function offer_confirm( array $paid, array $step ) {
+		return Commerce_Upsell::confirm( $paid, $step );
+	}
+
+	/**
+	 * Charges the offer ('yes' paid, 'pending' not confirmed yet).
+	 *
+	 * @param array $paid Order.
+	 * @param array $step Step.
+	 * @return string|\WP_Error
+	 */
+	public static function offer_charge( array $paid, array $step ) {
+		return Commerce_Upsell::charge( $paid, $step );
+	}
+
+	/**
+	 * Payment methods and one-click offers.
 	 *
 	 * @return array<int, array{label: string, ok: bool, text: string}>
 	 */
 	public static function offer_methods() {
-		$out = array();
-		foreach ( \ALC_Gateways::all() as $gateway ) {
-			if ( ! $gateway->enabled() ) {
-				continue;
-			}
-			$out[] = array(
-				'label' => wp_strip_all_tags( (string) $gateway->title() ),
-				'ok'    => false,
-				'text'  => __( 'Not yet: buyers go straight to the next page.', 'aluleth-funnels' ),
-			);
-		}
-		if ( ! $out ) {
-			$out[] = array(
-				'label' => __( 'Payment methods', 'aluleth-funnels' ),
-				'ok'    => false,
-				'text'  => __( 'No payment method is turned on in Aluleth Commerce.', 'aluleth-funnels' ),
-			);
-		}
-		return $out;
+		return Commerce_Upsell::methods();
+	}
+
+	/**
+	 * Whether a product can be a one-click offer (sold once, not a subscription).
+	 *
+	 * @param int $id Variation id.
+	 * @return bool
+	 */
+	public static function offer_sellable( $id ) {
+		return Commerce_Upsell::sellable( $id );
 	}
 }

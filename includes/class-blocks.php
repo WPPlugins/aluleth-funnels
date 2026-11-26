@@ -618,6 +618,14 @@ final class Blocks {
 		} else {
 			$html .= '<div class="alfn-offer-form">';
 		}
+		/**
+		 * Fields of the offer form, before its buttons (the store's: a withdrawal box for a download).
+		 *
+		 * @param string     $fields HTML.
+		 * @param array|null $step   Offer step.
+		 * @param array|null $paid   Order answered (null in previews).
+		 */
+		$html .= (string) apply_filters( 'aluleth_funnels_offer_fields', '', $step, $paid );
 		$html .= '<div class="wp-block-buttons is-content-justification-center is-layout-flex"><div class="wp-block-button">';
 		$html .= '<button type="' . ( $paid ? 'submit' : 'button' ) . '" name="alfn_answer" value="yes" class="wp-block-button__link wp-element-button alfn-offer-yes"' . ( $paid ? '' : ' disabled' ) . '>' . esc_html( $yes ) . '</button>';
 		$html .= '</div></div>';
@@ -630,7 +638,7 @@ final class Blocks {
 		if ( '' !== $note ) {
 			$html .= '<p class="alfn-offer-note">' . esc_html( $note ) . '</p>';
 		}
-		$html .= '<button type="' . ( $paid ? 'submit' : 'button' ) . '" name="alfn_answer" value="no" class="alfn-offer-no"' . ( $paid ? '' : ' disabled' ) . '>' . esc_html( $no ) . '</button>';
+		$html .= '<button type="' . ( $paid ? 'submit' : 'button' ) . '" name="alfn_answer" value="no" formnovalidate class="alfn-offer-no"' . ( $paid ? '' : ' disabled' ) . '>' . esc_html( $no ) . '</button>';
 		$html .= '<p class="alfn-offer-status screen-reader-text" role="status" aria-live="polite"></p>';
 		$html .= $paid ? '</form>' : '</div>';
 		if ( ! $paid && ! $editor ) {

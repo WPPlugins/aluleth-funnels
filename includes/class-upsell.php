@@ -518,6 +518,12 @@ final class Upsell {
 					$store::offer_mark( $paid, $step['id'], 'no' );
 					$answer = 'no';
 				} else {
+					$check = method_exists( $store, 'offer_confirm' ) ? $store::offer_confirm( $paid, $step ) : true;
+					if ( is_wp_error( $check ) && 'alfn_back' === $check->get_error_code() ) {
+						// Something to tick first (a download's withdrawal box): back to the offer, nothing is charged.
+						self::unlock( $lock );
+						self::go( Funnels::url( $step['id'], array_merge( $paid['ref'], array( 'alfn_need' => sanitize_key( (string) $check->get_error_message() ) ) ) ) );
+					}
 					$charging = true;
 					$done     = $store::offer_charge( $paid, $step );
 					$answer   = 'yes';
@@ -576,6 +582,10 @@ final class Upsell {
 			} elseif ( $prices['tax'] > 0 ) {
 				/* translators: 1: amount charged, 2: tax name (VAT, Tax), 3: tax amount. */
 				$total = sprintf( __( 'Total charged: %1$s (%2$s: %3$s).', 'aluleth-funnels' ), $store::money( $prices['total'] ), $prices['tax_label'], $store::money( $prices['tax'] ) );
+			}
+			if ( ! empty( $prices['delivery'] ) ) {
+				/* translators: 1: amount charged, 2: delivery and fees. */
+				$total = sprintf( __( 'Total charged: %1$s, with %2$s of delivery and fees.', 'aluleth-funnels' ), $store::money( $prices['total'] ), $store::money( $prices['delivery'] ) ) . ( $prices['tax'] > 0 && $prices['incl'] ? ' ' . $total : '' );
 			}
 			return array(
 				'name'    => $product['label'],

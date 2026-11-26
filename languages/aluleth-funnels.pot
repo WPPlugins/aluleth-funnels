@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aluleth Funnels 0.13.8\n"
+"Project-Id-Version: Aluleth Funnels 0.13.10\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aluleth-funnels\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-11T07:07:00+00:00\n"
+"POT-Creation-Date: 2026-11-25T07:28:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: aluleth-funnels\n"
@@ -73,7 +73,7 @@ msgstr ""
 
 #: includes/class-actions.php:326
 #: includes/class-admin.php:157
-#: includes/class-funnels.php:544
+#: includes/class-funnels.php:558
 msgid "Unknown kind of step."
 msgstr ""
 
@@ -95,13 +95,13 @@ msgstr ""
 
 #: includes/class-admin.php:153
 #: includes/class-ajax.php:29
-#: includes/class-funnels.php:541
+#: includes/class-funnels.php:555
 #: includes/class-screen-canvas.php:204
 msgid "This funnel no longer exists."
 msgstr ""
 
 #: includes/class-admin.php:154
-#: includes/class-funnels.php:446
+#: includes/class-funnels.php:460
 #: includes/class-screen-library.php:582
 msgid "This step no longer exists."
 msgstr ""
@@ -120,20 +120,20 @@ msgstr ""
 
 #. translators: %d: most steps in a funnel.
 #: includes/class-admin.php:159
-#: includes/class-funnels.php:548
+#: includes/class-funnels.php:562
 #, php-format
 msgid "A funnel can have up to %d steps."
 msgstr ""
 
 #: includes/class-admin.php:160
-#: includes/class-funnels.php:704
-#: includes/class-funnels.php:805
+#: includes/class-funnels.php:728
+#: includes/class-funnels.php:829
 msgid "These steps can not be joined."
 msgstr ""
 
 #: includes/class-admin.php:161
-#: includes/class-funnels.php:712
-#: includes/class-funnels.php:811
+#: includes/class-funnels.php:736
+#: includes/class-funnels.php:835
 msgid "This would send buyers round in a circle."
 msgstr ""
 
@@ -158,7 +158,7 @@ msgid "Saved, but the order bump stays off until you choose a product that is fo
 msgstr ""
 
 #: includes/class-admin.php:167
-#: includes/class-funnels.php:556
+#: includes/class-funnels.php:570
 msgid "This funnel already has the most one-click offers a funnel can have."
 msgstr ""
 
@@ -408,7 +408,7 @@ msgid "Choose the product of this checkout on the funnel canvas."
 msgstr ""
 
 #: includes/class-blocks.php:476
-#: includes/class-store-commerce.php:507
+#: includes/class-store-commerce.php:508
 #: includes/class-store-fluent.php:611
 #: includes/class-store-woo.php:487
 msgid "This offer can not be bought at the moment."
@@ -425,8 +425,8 @@ msgstr ""
 #: includes/class-blocks.php:506
 #: includes/class-screen-canvas.php:128
 #: includes/class-screen-canvas.php:614
-#: includes/class-store-commerce.php:737
 #: includes/class-store-commerce.php:738
+#: includes/class-store-commerce.php:739
 msgid "Paid"
 msgstr ""
 
@@ -517,28 +517,28 @@ msgid "One moment…"
 msgstr ""
 
 #. translators: %s: payment method (PayPal…).
-#: includes/class-blocks.php:627
+#: includes/class-blocks.php:635
 #, php-format
 msgid "One click: it is charged to %s, the payment method you just used. Nothing to fill in again."
 msgstr ""
 
-#: includes/class-blocks.php:628
+#: includes/class-blocks.php:636
 msgid "One click: it is charged to the payment method you just used. Nothing to fill in again."
 msgstr ""
 
-#: includes/class-blocks.php:637
+#: includes/class-blocks.php:645
 msgid "Preview: the buttons work for buyers who have just paid in this funnel."
 msgstr ""
 
-#: includes/class-blocks.php:687
+#: includes/class-blocks.php:695
 msgid "Add calendar: give the event a title and a start date and time in the block settings."
 msgstr ""
 
-#: includes/class-blocks.php:725
+#: includes/class-blocks.php:733
 msgid "Add to Google Calendar"
 msgstr ""
 
-#: includes/class-blocks.php:726
+#: includes/class-blocks.php:734
 msgid "Apple Calendar or Outlook (.ics)"
 msgstr ""
 
@@ -697,6 +697,161 @@ msgstr ""
 msgid "Please reload the page and try again."
 msgstr ""
 
+#: includes/class-commerce-upsell.php:133
+msgid "If you pay online (card, Apple Pay, Google Pay…), your payment method is kept for this order only, so you can add the offer on the next page in one click. It is forgotten after that page, and a few hours later at the latest."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-commerce-upsell.php:270
+#: includes/class-fluent-upsell.php:234
+#: includes/class-woo-upsell.php:343
+#, php-format
+msgid "Funnel offer “%s” accepted in one click."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-commerce-upsell.php:272
+#: includes/class-fluent-upsell.php:236
+#: includes/class-woo-upsell.php:345
+#, php-format
+msgid "Funnel offer “%s” declined."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-commerce-upsell.php:274
+#: includes/class-fluent-upsell.php:238
+#: includes/class-woo-upsell.php:347
+#, php-format
+msgid "Funnel offer “%s” accepted; waiting for the payment provider to confirm the payment."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-commerce-upsell.php:276
+#: includes/class-fluent-upsell.php:240
+#: includes/class-woo-upsell.php:349
+#, php-format
+msgid "Funnel offer “%s” accepted, but the payment did not go through."
+msgstr ""
+
+#. translators: %s: step name.
+#: includes/class-commerce-upsell.php:278
+#: includes/class-fluent-upsell.php:242
+#: includes/class-woo-upsell.php:351
+#, php-format
+msgid "Funnel offer “%s” not shown: this payment can not be charged again in one click."
+msgstr ""
+
+#. translators: %s: payment method.
+#: includes/class-commerce-upsell.php:326
+#: includes/class-fluent-upsell.php:311
+#: includes/class-woo-upsell.php:399
+#, php-format
+msgid "%s can not charge an offer in one click."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:330
+#: includes/class-fluent-upsell.php:315
+#: includes/class-woo-upsell.php:403
+msgid "The offered product is not for sale."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:333
+msgid "Subscriptions and licences sold by subscription can not be offered in one click yet."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:336
+#: includes/class-fluent-upsell.php:327
+#: includes/class-woo-upsell.php:407
+msgid "The offer price is 0."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:340
+#: includes/class-commerce-upsell.php:407
+#: includes/class-fluent-upsell.php:542
+#: includes/class-woo-upsell.php:497
+#: includes/class-woo-upsell.php:507
+#: includes/class-woo-upsell.php:550
+#: includes/class-woo-upsell.php:555
+msgid "The order for the offer could not be made."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:349
+msgid "The payment method can not take this amount."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:353
+msgid "The card of this order was not kept (paid another way, or the store could not keep it)."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:559
+msgid "VAT"
+msgstr ""
+
+#: includes/class-commerce-upsell.php:560
+msgid "excl. VAT"
+msgstr ""
+
+#: includes/class-commerce-upsell.php:609
+msgid "Tick the box to get the download now."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:610
+msgid "I want the download now and give up my right of withdrawal for it."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:628
+msgid "The amount changed since the page opened: here it is again. Nothing was charged."
+msgstr ""
+
+#. translators: %s: link to the terms and conditions.
+#: includes/class-commerce-upsell.php:633
+#, php-format
+msgid "Under the same %s as your order."
+msgstr ""
+
+#. translators: %s: link to the terms and conditions.
+#: includes/class-commerce-upsell.php:633
+msgid "terms and conditions"
+msgstr ""
+
+#: includes/class-commerce-upsell.php:694
+#: includes/class-fluent-upsell.php:346
+#: includes/class-woo-upsell.php:425
+msgid "This offer was already answered."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:815
+msgid "The order for the offer was not made."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:820
+#: includes/class-fluent-upsell.php:628
+#: includes/class-fluent-upsell.php:636
+#: includes/class-woo-upsell.php:754
+#: includes/class-woo-upsell.php:761
+msgid "The payment provider has still not confirmed this payment. Check it in your payment account before sending anything."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:878
+msgid "Yes: the card is kept for the order, then forgotten after the offers. Payments the bank wants the buyer to confirm skip the offer."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:879
+msgid "Update Aluleth Commerce to charge offers with Stripe."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:879
+msgid "It can not charge again without the buyer: buyers go straight to the next page."
+msgstr ""
+
+#: includes/class-commerce-upsell.php:884
+msgid "Payment methods"
+msgstr ""
+
+#: includes/class-commerce-upsell.php:886
+msgid "No payment method is turned on in Aluleth Commerce."
+msgstr ""
+
 #: includes/class-design.php:839
 msgid "“[A real customer’s words, added by you once you have them.]”"
 msgstr ""
@@ -748,65 +903,8 @@ msgstr ""
 msgid "The special offer in your order has changed and was taken out. Please check your order and pay again."
 msgstr ""
 
-#. translators: %s: step name.
-#: includes/class-fluent-upsell.php:234
-#: includes/class-woo-upsell.php:343
-#, php-format
-msgid "Funnel offer “%s” accepted in one click."
-msgstr ""
-
-#. translators: %s: step name.
-#: includes/class-fluent-upsell.php:236
-#: includes/class-woo-upsell.php:345
-#, php-format
-msgid "Funnel offer “%s” declined."
-msgstr ""
-
-#. translators: %s: step name.
-#: includes/class-fluent-upsell.php:238
-#: includes/class-woo-upsell.php:347
-#, php-format
-msgid "Funnel offer “%s” accepted; waiting for the payment provider to confirm the payment."
-msgstr ""
-
-#. translators: %s: step name.
-#: includes/class-fluent-upsell.php:240
-#: includes/class-woo-upsell.php:349
-#, php-format
-msgid "Funnel offer “%s” accepted, but the payment did not go through."
-msgstr ""
-
-#. translators: %s: step name.
-#: includes/class-fluent-upsell.php:242
-#: includes/class-woo-upsell.php:351
-#, php-format
-msgid "Funnel offer “%s” not shown: this payment can not be charged again in one click."
-msgstr ""
-
-#. translators: %s: payment method.
-#: includes/class-fluent-upsell.php:311
-#: includes/class-woo-upsell.php:399
-#, php-format
-msgid "%s can not charge an offer in one click."
-msgstr ""
-
-#: includes/class-fluent-upsell.php:315
-#: includes/class-woo-upsell.php:403
-msgid "The offered product is not for sale."
-msgstr ""
-
 #: includes/class-fluent-upsell.php:318
 msgid "Subscriptions can not be offered in one click yet."
-msgstr ""
-
-#: includes/class-fluent-upsell.php:327
-#: includes/class-woo-upsell.php:407
-msgid "The offer price is 0."
-msgstr ""
-
-#: includes/class-fluent-upsell.php:346
-#: includes/class-woo-upsell.php:425
-msgid "This offer was already answered."
 msgstr ""
 
 #: includes/class-fluent-upsell.php:354
@@ -824,26 +922,11 @@ msgstr ""
 msgid "The one-click offer was not paid: order canceled."
 msgstr ""
 
-#: includes/class-fluent-upsell.php:542
-#: includes/class-woo-upsell.php:497
-#: includes/class-woo-upsell.php:507
-#: includes/class-woo-upsell.php:550
-#: includes/class-woo-upsell.php:555
-msgid "The order for the offer could not be made."
-msgstr ""
-
 #. translators: 1: step name, 2: order number.
 #: includes/class-fluent-upsell.php:547
 #: includes/class-woo-upsell.php:541
 #, php-format
 msgid "One-click offer “%1$s”, after order #%2$s."
-msgstr ""
-
-#: includes/class-fluent-upsell.php:628
-#: includes/class-fluent-upsell.php:636
-#: includes/class-woo-upsell.php:754
-#: includes/class-woo-upsell.php:761
-msgid "The payment provider has still not confirmed this payment. Check it in your payment account before sending anything."
 msgstr ""
 
 #: includes/class-fluent-upsell.php:716
@@ -967,18 +1050,18 @@ msgstr ""
 msgid "Elementor"
 msgstr ""
 
-#: includes/class-funnels.php:348
+#: includes/class-funnels.php:362
 #: includes/class-screen-import.php:88
 #: includes/class-screen-library.php:105
 msgid "New funnel"
 msgstr ""
 
-#: includes/class-funnels.php:556
+#: includes/class-funnels.php:570
 msgid "This funnel already has its one-click offer."
 msgstr ""
 
 #. translators: %s: funnel name.
-#: includes/class-funnels.php:1021
+#: includes/class-funnels.php:1045
 #, php-format
 msgid "%s (copy)"
 msgstr ""
@@ -3083,35 +3166,23 @@ msgstr ""
 msgid "My first funnel"
 msgstr ""
 
-#: includes/class-store-commerce.php:242
+#: includes/class-store-commerce.php:243
 #: includes/class-store-fluent.php:291
 msgid "Tax"
 msgstr ""
 
-#: includes/class-store-commerce.php:505
+#: includes/class-store-commerce.php:506
 #: includes/class-store-fluent.php:609
 #: includes/class-store-woo.php:485
 msgid "Your cart is empty."
 msgstr ""
 
-#: includes/class-store-commerce.php:739
+#: includes/class-store-commerce.php:740
 msgid "Refunded"
 msgstr ""
 
-#: includes/class-store-commerce.php:741
+#: includes/class-store-commerce.php:742
 msgid "Waiting for payment"
-msgstr ""
-
-#: includes/class-store-commerce.php:782
-msgid "Not yet: buyers go straight to the next page."
-msgstr ""
-
-#: includes/class-store-commerce.php:787
-msgid "Payment methods"
-msgstr ""
-
-#: includes/class-store-commerce.php:789
-msgid "No payment method is turned on in Aluleth Commerce."
 msgstr ""
 
 #: includes/class-store-woo.php:485
@@ -3304,43 +3375,49 @@ msgid "Edit the funnel step"
 msgstr ""
 
 #. translators: 1: tax name (VAT, Tax), 2: tax amount.
-#: includes/class-upsell.php:575
+#: includes/class-upsell.php:581
 #, php-format
 msgid "%1$s included: %2$s."
 msgstr ""
 
 #. translators: 1: amount charged, 2: tax name (VAT, Tax), 3: tax amount.
-#: includes/class-upsell.php:578
+#: includes/class-upsell.php:584
 #, php-format
 msgid "Total charged: %1$s (%2$s: %3$s)."
 msgstr ""
 
+#. translators: 1: amount charged, 2: delivery and fees.
+#: includes/class-upsell.php:588
+#, php-format
+msgid "Total charged: %1$s, with %2$s of delivery and fees."
+msgstr ""
+
 #. translators: %s: step name.
-#: includes/class-upsell.php:610
+#: includes/class-upsell.php:620
 #, php-format
 msgid "Choose the product offered in “%s” first."
 msgstr ""
 
 #. translators: %s: step name.
-#: includes/class-upsell.php:615
+#: includes/class-upsell.php:625
 #, php-format
 msgid "The price of the offer in “%s” is 0: choose a price above 0."
 msgstr ""
 
 #. translators: %s: step name.
-#: includes/class-upsell.php:619
+#: includes/class-upsell.php:629
 #, php-format
 msgid "Join “%s” to the page buyers see after the offer (usually the thank-you page)."
 msgstr ""
 
 #. translators: %s: step name.
-#: includes/class-upsell.php:625
+#: includes/class-upsell.php:635
 #, php-format
 msgid "“%s” must come right after a checkout, or after offers or conditions that come after one: the offer is charged to the payment just made."
 msgstr ""
 
 #. translators: %s: store name.
-#: includes/class-upsell.php:636
+#: includes/class-upsell.php:646
 #, php-format
 msgid "None of your %s payment methods can charge a one-click offer yet (see Funnels › Settings). Remove the offer step to go live."
 msgstr ""
